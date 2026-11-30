@@ -3,149 +3,275 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>HQ Design System — Denys Zagorodny</title>
-<meta name="description" content="Case study: building a scalable Figma design system, design tokens and starter pages for HQ, a corporate mobility platform.">
-<meta property="og:type" content="website">
+<title>Building a scalable design system for HQ — Denys Zagorodny</title>
+<meta name="description" content="Case study: turning fragmented Figma libraries, inconsistent styles and detached components into a structured, reusable design system for HQ, an enterprise transportation platform.">
+<meta property="og:type" content="article">
 <meta property="og:site_name" content="Denys Zagorodny">
-<meta property="og:title" content="HQ Design System — Denys Zagorodny">
-<meta property="og:description" content="Case study: building a scalable Figma design system, design tokens and starter pages for HQ, a corporate mobility platform.">
-<meta property="og:url" content="https://denyszag.com/design-system">
-<meta name="twitter:card" content="summary">
-<link rel="canonical" href="https://denyszag.com/design-system">
+<meta property="og:title" content="Building a scalable design system for HQ — Denys Zagorodny">
+<meta property="og:url" content="https://denyszag.com/design-system.html">
+<link rel="canonical" href="https://denyszag.com/design-system.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="case-study.css">
 </head>
-<body>
-<div class="page">
+<body id="top">
 
-  <!-- header -->
-  <header class="header">
-    <nav class="nav" aria-label="Main">
-      <a class="tab" href="index.html">Denys Zagorodny</a>
-      <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
-        <svg class="icon-menu" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 4.66536V3.33203H14V4.66536H2ZM2 12.6654V11.332H14V12.6654H2ZM2 8.66536V7.33203H14V8.66536H2Z" fill="currentColor"/></svg>
-        <svg class="icon-close" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.4 19 5 17.6l5.6-5.6L5 6.4 6.4 5l5.6 5.6L17.6 5 19 6.4 13.4 12l5.6 5.6-1.4 1.4-5.6-5.6L6.4 19Z" fill="currentColor"/></svg>
-      </button>
-      <div class="nav__menu" id="nav-menu">
-        <div class="nav-primary">
-          <a class="tab" href="index.html#latest-projects">Latest Projects</a>
-          <a class="tab" href="index.html#about-me">About Me</a>
-        </div>
-        <div class="nav-secondary">
-          <a class="tab" href="#contact">Contact</a>
-          <a class="tab" href="assets/resume-denys-2026.pdf" download="Denys-Zagorodny-Resume-2026.pdf">Resume <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M7.33464 2.66797V10.7846L3.6013 7.0513L2.66797 8.0013L8.0013 13.3346L13.3346 8.0013L12.4013 7.0513L8.66797 10.7846V2.66797H7.33464Z" fill="currentColor"/></svg></a>
-        </div>
-      </div>
+<header class="site-header">
+  <div class="site-header__content">
+    <a class="site-header__name" href="index.html">Denys Zagorodny</a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="index.html#work">Work</a>
+      <a href="index.html#about">About</a>
+      <a href="#contact">Contact</a>
     </nav>
-  </header>
+  </div>
+</header>
 
-  <!-- body -->
-  <main class="body">
+<main>
 
-    <!-- Hero -->
-    <section class="project-hero wrap" id="hero">
-      <h1 class="h1" data-reveal style="--d:0ms">HQ Design System</h1>
-      <p class="intro ds-lead" data-reveal style="--d:160ms">Building a scalable design system for an existing corporate mobility platform</p>
-    </section>
-
-    <!-- About Project -->
-    <section class="section" id="about-project">
-      <h2 class="h2-header h2">About Project</h2>
-      <div class="about ds-about" data-reveal style="--d:100ms">
-        <div class="about__text">
-          <div class="copy">
-            <p class="lg">HQ’s existing design system was incomplete and outdated, creating the need for a more consistent and maintainable foundation.</p>
-            <span class="rule"></span>
-            <p>I was responsible for building a new Figma component library and organizing the design foundations, including colors, typography, effects, and design tokens.</p>
-          </div>
-        </div>
-        <div class="shot ds-about__image shot--top" data-label="HQ design system overview"><img src="assets/hq-ds/about.png" alt="Pages of the HQ Figma library: typography, buttons, inputs, colors and tabs"></div>
-      </div>
-    </section>
-
-    <!-- The Challenge -->
-    <section class="section" id="challenge">
-      <h2 class="h2-header h2">The Challenge</h2>
-      <div class="intro-block ds-text center">
-        <p class="lg">My task was to establish a more structured and maintainable design foundation while working within the constraints of an existing product.</p>
-        <span class="rule"></span>
-        <p>Rather than designing a system from scratch for a new interface, I needed to organize and standardize existing patterns, identify missing components, and create a library that could support both the current product and future improvements.</p>
-      </div>
-    </section>
-
-    <!-- Foundations & Design Tokens -->
-    <section class="section" id="foundations">
-      <h2 class="h2-header h2">Foundations &amp; Design Tokens</h2>
-      <div class="intro-block ds-text center">
-        <p class="lg">I organized HQ’s visual foundations, including colors, typography, shadows, spacing, and border radius, into a structured system of reusable styles and consistent values.</p>
-        <span class="rule"></span>
-        <p>I established naming conventions and organized design tokens into logical layers, separating foundational values from their intended usage. This structure improves maintainability, ensures consistency across components, and simplifies system-wide visual updates.</p>
-      </div>
-      <div class="ds-media" data-reveal style="--d:100ms">
-        <div class="shot ds-media__shot" data-label="Foundations"><img src="assets/hq-ds/ds-foundations.png" alt="HQ foundations in Figma: color palettes, typography scale, spacing and border radius"></div>
-        <div class="shot ds-media__shot" data-label="Design tokens"><img src="assets/hq-ds/ds-tokens.png" alt="HQ design tokens in Figma, organized into primitive and semantic layers"></div>
-      </div>
-      <p class="message ds-message">The new token system currently supports the light theme only. HQ’s existing dark theme is scheduled for a redesign, so it isn’t included yet.</p>
-    </section>
-
-    <!-- Component Library -->
-    <section class="section" id="component-library">
-      <h2 class="h2-header h2">Component Library</h2>
-      <p class="lg ds-text center">The goal was to create a flexible system that supports HQ’s existing interface while making future design work faster, more consistent, and easier to maintain.</p>
-      <div class="ds-row" data-reveal style="--d:100ms">
-        <div class="ds-row__text">
-          <h3 class="h3">Component Structure &amp; Properties</h3>
-          <p>I used Figma’s component properties and variants to simplify configuration, reduce duplication, and avoid detaching instances.</p>
-        </div>
-        <div class="shot ds-row__shot ds-row__shot--layers" data-label="Layers and properties"><img src="assets/hq-ds/layers-and-properties.png" alt="A component's layer structure and its properties panel in Figma"></div>
-      </div>
-      <div class="ds-row" data-reveal style="--d:100ms">
-        <div class="ds-row__text">
-          <h3 class="h3">Consistency &amp; Maintainability</h3>
-          <p>I connected reusable components to shared styles and design tokens, so changes to colors, typography, spacing, and other properties are managed centrally and reflected across all instances.</p>
-        </div>
-        <div class="shot ds-row__shot ds-row__shot--styles" data-label="Tokens and styles"><img src="assets/hq-ds/tokens-and-styles.png" alt="Components such as a date picker and a select, linked to shared styles and tokens"></div>
-      </div>
-    </section>
-
-    <!-- Starter Pages -->
-    <section class="section" id="starter-pages">
-      <h2 class="h2-header h2">Starter Pages &amp; Practical Application</h2>
-      <div class="intro-block ds-text center">
-        <p class="lg">Beyond the original project requirements, I created a separate Figma file containing starter examples of HQ’s main product pages, built entirely using components from the new library.</p>
-        <span class="rule"></span>
-        <p>These pages demonstrate how individual components work together in real product layouts while providing a reusable starting point for future designs, reducing repetitive work and ensuring consistency through established patterns.</p>
-      </div>
-      <div class="shot ds-wide ds-wide--starter" data-reveal style="--d:100ms" data-label="Starter pages"><img src="assets/hq-ds/starter-pages.png" alt="Figma file with starter pages of HQ's main product screens built from library components"></div>
-    </section>
-
-    <!-- Outcome -->
-    <section class="section" id="outcome">
-      <h2 class="h2-header h2">Outcome</h2>
-      <p class="lg ds-text center">The project delivered a structured design system for HQ, including reusable Figma components, organized visual foundations, design tokens, and starter pages, with the library already in use by HQ’s product designer to improve consistency and reduce repetitive work.</p>
-      <div class="shot ds-wide ds-wide--outcome" data-reveal style="--d:100ms" data-label="Design system overview"><img src="assets/hq-ds/outcome.png" alt="Overview of the HQ design system: foundations, tokens, components and starter pages"></div>
-    </section>
-
-  </main>
-
-  <!-- footer -->
-  <footer class="footer" id="contact">
-    <p class="h1">Let’s
-Connect</p>
-    <div class="contacts">
-      <a class="btn btn--outline" href="mailto:hello@denyszag.com">hello@denyszag.com</a>
-      <a class="btn btn--outline" href="https://www.linkedin.com/in/denyszagorodny" target="_blank" rel="noopener">LinkedIn <img src="assets/icon/arrow-outward.svg" alt="" width="20" height="20"></a>
+  <section class="section section--hero" id="hero" aria-label="Introduction">
+    <div class="sub-section hero-copy">
+      <p class="eyebrow" data-fade style="--d:50ms; --dur:600ms; --ease:ease-in">Case study · Design system · HQ</p>
+      <h1 class="hero-title hero-title--page" data-fade style="--d:300ms; --dur:1.1s; --ease:ease-in">Building a scalable design system for <span class="accent">HQ</span></h1>
+      <p class="hero-intro" data-fade style="--d:600ms; --dur:1s; --ease:ease-in">Turning fragmented Figma libraries, inconsistent styles and detached components into a structured, reusable design system for an enterprise transportation platform.</p>
     </div>
-  </footer>
+    <dl class="sub-section details" data-reveal style="margin-block:0; --d:900ms; --dur:1s; --dist:120px; --ease:ease-out">
+      <div class="detail"><dt class="detail__label">Role</dt><dd class="detail__value" style="margin:0">Independent product designer</dd></div>
+      <div class="detail"><dt class="detail__label">Project</dt><dd class="detail__value" style="margin:0">HQ - enterprise ground transportation</dd></div>
+      <div class="detail"><dt class="detail__label">Users of the system</dt><dd class="detail__value" style="margin:0">One in-house designer</dd></div>
+      <div class="detail"><dt class="detail__label">Tools</dt><dd class="detail__value" style="margin:0">Figma - variables, Auto Layout, Slots</dd></div>
+    </dl>
+<figure class="holder sub-section">
+  <div class="image-area image-area--lg image-area--flush" data-reveal style="--d:1.2s; --dur:1s; --dist:120px; --ease:ease-out">
+    <div class="image-area__content image-area__content--bleed">
+      <img src="assets/hq-design-system/hero-cover-colors-tokens-button.png" alt="Colours, tokens and button component from the new HQ design system" width="1212" height="572">
+    </div>
+  </div>
+</figure>
+    <div class="stat-cards sub-section">
+      <div class="stat-card"><div class="type-reduction"><span class="num num--xl num--subtle">16</span><span class="type-reduction__arrow" aria-hidden="true">→</span><span class="num num--xl num--accent">38</span></div><p class="stat-card__caption">Reusable components</p></div>
+      <div class="stat-card"><div class="type-reduction"><span class="num num--xl num--subtle">35</span><span class="type-reduction__arrow" aria-hidden="true">→</span><span class="num num--xl num--accent">6</span></div><p class="stat-card__caption">Text styles, after consolidation</p></div>
+      <div class="stat-card"><p class="num num--xl">4px</p><p class="stat-card__caption">Shared scale for spacing and sizing</p></div>
+    </div>
+  </section>
 
-  <button class="back-to-top" type="button" aria-label="Back to top">
-    <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M10 9.0013L6.16667 12.8346L5 11.668L10 6.66797L15 11.668L13.8333 12.8346L10 9.0013Z" fill="currentColor"/></svg>
-  </button>
-
+<section class="section" id="overview">
+  <div class="cs-row">
+    <h2 class="t-heading-section cs-title"><span class="cs-title__num">01</span>Overview</h2>
+    <div class="cs-body">
+<div class="cs-text prose">
+        <p class="lead c-primary">A practical design system for one designer.</p>
+        <div><p>HQ’s existing Figma libraries contained outdated components, inconsistent styles and fragmented design assets. I rebuilt the foundations, created a structured component library and introduced reusable page patterns to make ongoing product design more consistent and efficient.</p><p>I audited the existing UI assets; defined styles, naming and component architecture; and built the tokens, reusable components and page patterns. With one designer using the system, extensive documentation wasn’t needed — ease of use inside Figma and practical adoption mattered most.</p></div>
+      </div>
+      <div class="callout"><p class="callout__label t-label-overline">Core problem</p><p class="callout__text">The existing design assets were useful but fragmented. The challenge was to establish one coherent system without disrupting the product’s existing visual language.</p></div>
+    </div>
+  </div>
+</section>
+<section class="section" id="challenge">
+  <div class="cs-row">
+    <h2 class="t-heading-section cs-title"><span class="cs-title__num">02</span>The challenge</h2>
+    <div class="cs-body">
+<div class="cs-text prose">
+        <p class="lead c-primary">From fragmented files to one consistent system.</p>
+        <p>The designer was already using components from existing libraries. Over time, components and styles from different sources had built up across two Figma files, and ongoing UI experimentation left many components detached from their originals.</p>
+      </div>
+      <div class="pillars pillars--grid"><div class="pillar"><p class="pillar__title">Fragmented libraries</p><p class="pillar__desc">Styles and components were mixed across two Figma files, including obsolete and inconsistent assets.</p></div><div class="pillar"><p class="pillar__title">Detached components</p><p class="pillar__desc">Many product screens no longer linked to maintained, reusable library components.</p></div><div class="pillar"><p class="pillar__title">Inconsistent foundations</p><p class="pillar__desc">Typography had overlapping styles; spacing, sizing, colours and corner radii were applied inconsistently.</p></div><div class="pillar"><p class="pillar__title">Unclear component structure</p><p class="pillar__desc">Naming, variants and exposed properties made components harder to find, configure and maintain.</p></div></div>
+    </div>
+  </div>
+  <div class="two-up sub-section"><figure class="holder">
+  <div class="image-area image-area--md image-area--flush image-area--zoomable" tabindex="0" role="button" aria-label="Enlarge image: The two original library files with mixed components and styles" data-zoom data-zoom-src="assets/hq-design-system/zoom/challenge-before-two-legacy-libraries.png?v=20261129d" data-zoom-width="1200">
+    <div class="image-area__content">
+      <img src="assets/hq-design-system/challenge-before-two-legacy-libraries.png" alt="The two original library files with mixed components and styles" width="1160" height="560">
+    </div>
+  </div>
+  <figcaption class="holder__caption">Before — two libraries, mixed sources.</figcaption>
+</figure>
+<figure class="holder">
+  <div class="image-area image-area--md image-area--flush image-area--flush-right image-area--zoomable" tabindex="0" role="button" aria-label="Enlarge image: Detached component examples and inconsistent type, spacing and radii" data-zoom data-zoom-src="assets/hq-design-system/zoom/challenge-audit-detached-components-spacing.png?v=20261129e" data-zoom-width="1200">
+    <div class="image-area__content">
+      <img src="assets/hq-design-system/challenge-audit-detached-components-spacing.png" alt="Detached component examples and inconsistent type, spacing and radii" width="604" height="280">
+    </div>
+  </div>
+  <figcaption class="holder__caption">Audit findings.</figcaption>
+</figure>
 </div>
-<script src="app.js"></script>
+</section>
+<section class="section" id="approach">
+  <div class="cs-row">
+    <h2 class="t-heading-section cs-title"><span class="cs-title__num">03</span>Approach</h2>
+    <div class="cs-body">
+<div class="cs-text prose">
+        <p class="lead c-primary">Audit, simplify, rebuild, encourage adoption.</p>
+        <p>I ran a quick inventory to find recurring patterns, outdated elements and inconsistencies. Rather than inventing a new visual language, I focused on simplifying the existing one and making correct reuse easier.</p>
+      </div>
+    </div>
+  </div>
+  <div class="steps"><div class="step"><p class="step__num">01</p><div class="step__text"><p class="step__title">Audit and inventory</p><p class="step__desc">Review the two existing files, component usage and inconsistencies.</p></div></div><div class="step"><p class="step__num">02</p><div class="step__text"><p class="step__title">Define foundations</p><p class="step__desc">Consolidate visual styles; introduce a 4px-based scale and tokens.</p></div></div><div class="step"><p class="step__num">03</p><div class="step__text"><p class="step__title">Rebuild components</p><p class="step__desc">Standardise naming, variants and properties; use Slots where valuable.</p></div></div><div class="step"><p class="step__num">04</p><div class="step__text"><p class="step__title">Add page patterns</p><p class="step__desc">Build ready-to-use full pages from new components to minimise legacy reuse.</p></div></div></div>
+  <blockquote class="quote lead sub-section" style="margin-inline:auto">Make the system predictable and easy to use, not unnecessarily large or complicated. A one-designer team needs usable components more than extensive documentation.</blockquote>
+</section>
+<section class="section" id="foundations">
+  <div class="cs-row">
+    <h2 class="t-heading-section cs-title"><span class="cs-title__num">04</span>Foundations</h2>
+    <div class="cs-body">
+<div class="cs-text prose">
+        <p class="lead c-primary">A smaller, more consistent set of styles.</p>
+        <p>I consolidated overlapping text styles and standardised colours, radius, shadows, spacing and component sizing. A 4px-based scale gives shared rules and reduces arbitrary values.</p>
+      </div>
+    </div>
+  </div>
+  <div class="two-up sub-section">
+    <div class="card-box card-box--lg"><p class="t-label-overline label">Typography</p>
+      <div class="type-reduction type-reduction--lg"><div class="type-col"><span class="num num--xxl num--subtle">35</span><span class="c-muted">original styles</span></div><span class="type-reduction__arrow" aria-hidden="true">→</span><div class="type-col"><span class="num num--xxl num--accent">6</span><span class="c-secondary">consolidated styles</span></div></div>
+      <p class="c-secondary">The reduced set gives a clearer hierarchy and fewer near-duplicate choices.</p></div>
+    <div class="card-box card-box--lg" style="gap:12px"><p class="t-label-overline label">4px spacing scale</p>
+      <div class="scale" style="margin-top:12px"><div class="scale__row"><span>4px</span><div class="scale__bar" style="width:16px"></div></div><div class="scale__row"><span>8px</span><div class="scale__bar" style="width:32px"></div></div><div class="scale__row"><span>12px</span><div class="scale__bar" style="width:48px"></div></div><div class="scale__row"><span>16px</span><div class="scale__bar" style="width:64px"></div></div><div class="scale__row"><span>24px</span><div class="scale__bar" style="width:96px"></div></div><div class="scale__row"><span>32px</span><div class="scale__bar" style="width:128px"></div></div></div>
+      <p class="c-secondary" style="margin-top:12px">The 4px scale is the base; individual component decisions still respect context.</p></div>
+  </div>
+    <figure class="holder sub-section">
+    <div class="image-area image-area--lg">
+      <div class="image-area__content">
+        <img src="assets/hq-design-system/foundations-typography-audit-to-scale.png" alt="Typography audit: 35 text styles found, and the 6 styles in the new design system" width="1200" height="378" class="img-1200x378">
+      </div>
+    </div>
+    <figcaption class="holder__caption">Left: 35 text styles found during the UI audit, most missing from the old design system. Right: the 6 styles in the new design system.</figcaption>
+  </figure>
+  
+  <div class="sub-head sub-section">
+    <h3 class="t-heading-subsection h-sub">Token architecture</h3>
+    <div class="sub-head__body">
+      <p>I introduced design tokens so reusable values stay consistent and are easier to maintain. The system supports the light theme today; dark-theme tokens can be added when the upcoming visual redesign defines that direction.</p>
+      <div class="tokens">
+        <div class="token"><b>Primitive values</b><span>Colour values (HEX) · Secondary colour values (HEX) · Font family · Font weight · Spacing · Opacity</span></div>
+        <p class="token-arrow" aria-hidden="true">↓</p>
+        <div class="token"><b>Semantic values</b><span>Semantic colours · Typography · Border · Radius · Spacing · Opacity</span></div>
+        <p class="token-arrow" aria-hidden="true">↓</p>
+        <div class="token-row"><div class="token token--accent"><b>Mapped values</b><span>Surface · Text · Icon · Border · Opacity · Components</span></div><div class="token token--accent"><b>Responsive values</b><span>Sizing · Spacing · Typography · Layout grid</span></div></div>
+      </div>
+    </div>
+  </div>
+  
+</section>
+<section class="section" id="components">
+  <div class="cs-row">
+    <h2 class="t-heading-section cs-title"><span class="cs-title__num">05</span>Component library</h2>
+    <div class="cs-body">
+<div class="cs-text prose">
+        <p class="lead c-primary">Flexibility with fewer unnecessary choices.</p>
+        <p>With the foundations in place, I built reusable components for HQ’s recurring interface patterns, using Auto Layout, consistent naming, component properties and variants so their behaviour is predictable and they are easy to configure.</p>
+      </div>
+      <div class="pillars"><div class="pillar"><p class="pillar__title">Predictable structure</p><p class="pillar__desc">Consistent naming and a shared approach to variants and properties make the library easier to navigate.</p></div><div class="pillar"><p class="pillar__title">Flexible content</p><p class="pillar__desc">Figma Slots in suitable components, instead of a variant for every possible content combination.</p></div></div>
+    </div>
+  </div>
+  <div class="coverage"><div class="type-reduction type-reduction--lg"><span class="num num--xxl num--subtle">16</span><span class="type-reduction__arrow" aria-hidden="true">→</span><span class="num num--xxl num--accent">38</span></div><div class="coverage__text"><p class="t-label-overline c-muted">Component coverage</p><p>I expanded the library based on the product’s recurring design needs. The aim was usable coverage, not simply a higher component count.</p></div></div>
+  <div class="sub-section" style="display:flex;flex-direction:column;gap:24px">
+  <h3 class="t-heading-subsection h-sub" style="white-space:normal">Consistent by default, flexible where it counts</h3>
+  <p class="prose" style="max-width:869px">A shared naming pattern and the same set of properties across components make the library predictable: once you know one component, you know how to find and configure the next. Slots provide flexibility without multiplying variants.</p>
+  <div class="two-up"><figure class="holder">
+  <div class="image-area image-area--sm image-area--zoomable image-area--center" tabindex="0" role="button" aria-label="Enlarge image: Component properties for button, checkbox and input" data-zoom>
+    <div class="image-area__content">
+      <img src="assets/hq-design-system/comp-library-component-properties-button-checkbox-input.png" alt="Component properties for button, checkbox and input" width="596" height="218">
+    </div>
+  </div>
+  <figcaption><p class="fig__title">Predictable structure in practice</p><p class="fig__caption">Different components, one shared set of properties.</p></figcaption>
+</figure>
+<figure class="holder">
+  <div class="image-area image-area--sm image-area--zoomable image-area--center" tabindex="0" role="button" aria-label="Enlarge image: Slots in passenger and pickup cards" data-zoom>
+    <div class="image-area__content">
+      <img src="assets/hq-design-system/comp-library-slots-passenger-pickup-cards.png" alt="Slots in passenger and pickup cards" width="595" height="250">
+    </div>
+  </div>
+  <figcaption><p class="fig__title">Slots in practice</p><p class="fig__caption">One structure, different content.</p></figcaption>
+</figure>
+</div>
+</div>
+
+</section>
+<section class="section" id="patterns">
+  <div class="cs-row">
+    <h2 class="t-heading-section cs-title"><span class="cs-title__num">06</span>Page patterns</h2>
+    <div class="cs-body">
+<div class="cs-text prose">
+        <p class="lead c-primary">Making the library easier to adopt.</p>
+        <p>A component library alone wouldn’t stop future work from copying old, detached UI. So I created a separate Figma Starter Pages file with reusable full-page patterns for common HQ screens.</p>
+      </div>
+      <div class="callout"><p class="callout__label t-label-overline">Why page patterns</p><p class="callout__text">Starting from a maintained page makes it less likely that legacy components and inconsistent styles creep back in. It also cuts down repetitive page assembly.</p></div>
+    </div>
+  </div>
+  <div class="trio"><figure class="holder">
+  <div class="image-area image-area--sm image-area--zoomable" tabindex="0" role="button" aria-label="Enlarge image: New booking page pattern with four steps" data-zoom data-zoom-src="assets/hq-design-system/zoom/patterns-new-booking-four-steps.png?v=20261129e" data-zoom-width="1200">
+    <div class="image-area__content">
+      <img src="assets/hq-design-system/patterns-new-booking-four-steps.png" alt="New booking page pattern with four steps" width="378" height="239">
+    </div>
+  </div>
+  <figcaption class="holder__caption">New booking.</figcaption>
+</figure>
+<figure class="holder">
+  <div class="image-area image-area--sm image-area--zoomable" tabindex="0" role="button" aria-label="Enlarge image: Manage booking page pattern with tabs" data-zoom data-zoom-src="assets/hq-design-system/zoom/patterns-manage-booking-tabs.png?v=20261129e" data-zoom-width="1200">
+    <div class="image-area__content">
+      <img src="assets/hq-design-system/patterns-manage-booking-tabs.png" alt="Manage booking page pattern with tabs" width="378" height="239">
+    </div>
+  </div>
+  <figcaption class="holder__caption">Manage booking.</figcaption>
+</figure>
+<figure class="holder">
+  <div class="image-area image-area--sm image-area--zoomable" tabindex="0" role="button" aria-label="Enlarge image: Admin settings page pattern with tabs" data-zoom data-zoom-src="assets/hq-design-system/zoom/patterns-admin-settings-tabs.png?v=20261129f" data-zoom-width="1200">
+    <div class="image-area__content">
+      <img src="assets/hq-design-system/patterns-admin-settings-tabs.png" alt="Admin settings page pattern with tabs" width="378.67" height="239">
+    </div>
+  </div>
+  <figcaption class="holder__caption">Admin settings.</figcaption>
+</figure>
+</div>
+</section>
+<section class="section" id="outcome">
+  <div class="cs-row">
+    <h2 class="t-heading-section cs-title"><span class="cs-title__num">07</span>Outcome</h2>
+    <div class="cs-body">
+<div class="cs-text prose"><p class="lead c-primary">A system designed for everyday use.</p></div>
+      <div class="pillars"><div class="pillar"><p class="pillar__title">Already in use</p><p class="pillar__desc">The HQ designer has started using components from the new library for ongoing design work.</p></div><div class="pillar"><p class="pillar__title">Planned next steps</p><p class="pillar__desc">Engineering adoption of styles and tokens is planned but hasn’t started yet. Dark-theme variables are a future step.</p></div></div>
+    </div>
+  </div>
+  <div class="holder--right sub-section"><figure class="holder">
+  <div class="image-area image-area--lg">
+    <div class="image-area__content">
+      <img src="assets/hq-design-system/outcome-components-in-use-new-booking.png" alt="Components from the new library in use on the new booking page" width="765" height="331">
+    </div>
+  </div>
+</figure>
+</div>
+</section>
+<section class="section" id="reflection">
+  <div class="cs-row">
+    <h2 class="t-heading-section cs-title"><span class="cs-title__num">08</span>Reflection</h2>
+    <div class="cs-body">
+<blockquote class="quote lead" style="margin:0">A design system is valuable when it is easy to find, configure and reuse. Patterns and intuitive component properties help turn reusable assets into everyday practice.</blockquote>
+    </div>
+  </div>
+</section>
+</main>
+
+<a class="next-case" href="project.html">
+  <div><p class="next-case__label t-label-eyebrow">Next case study</p><p class="next-case__title">Simplifying a complex transportation platform</p></div>
+  <span class="next-case__arrow" aria-hidden="true">→</span>
+</a>
+
+<footer class="site-footer" id="contact">
+  <div class="site-footer__body">
+    <a class="footer-email" href="mailto:hello@denyszag.com">hello@denyszag.com</a>
+    <div class="footer-row">
+      <div class="contact-links">
+        <a class="btn btn--flat" href="https://www.linkedin.com/in/denyszagorodny" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn btn--flat" href="assets/resume-denys-2026.pdf" download="Denys-Zagorodny-Resume-2026.pdf">CV (PDF) ↓</a>
+      </div>
+      <a class="btn btn--flat" href="#top">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<script src="home.js"></script>
+<script src="case-study.js"></script>
 </body>
 </html>

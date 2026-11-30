@@ -1,0 +1,307 @@
+/* Home page — built from Figma "home-page" (node 347:36431).
+   Design tokens mirror the Figma variable collection "portfolio-tokens" (mode: desktop) and the file's text/effect styles.
+   Figma variable "color/text/primary" = CSS var --color-text-primary, etc. Separate from styles.css so project.html and design-system.html are untouched. */
+
+/* ───────── Tokens: palette ───────── */
+:root {
+  --color-blue-25: #f4f6fe;  --color-blue-50: #e9edfe;  --color-blue-100: #d3dafc; --color-blue-150: #bec8fb;
+  --color-blue-200: #a8b5f9; --color-blue-250: #92a3f8; --color-blue-300: #7c90f6; --color-blue-350: #667ef5;
+  --color-blue-400: #516bf3; --color-blue-450: #3b59f2; --color-blue-500: #2546f0; --color-blue-550: #213fd8;
+  --color-blue-600: #1e38c0; --color-blue-650: #1a31a8; --color-blue-700: #162a90; --color-blue-750: #132378;
+  --color-blue-800: #0f1c60; --color-blue-850: #0b1548; --color-blue-900: #070e30;
+
+  --color-grey-25: #fafafa;  --color-grey-50: #f6f6f6;  --color-grey-100: #ededed; --color-grey-150: #e3e3e3;
+  --color-grey-200: #dadada; --color-grey-250: #d1d1d1; --color-grey-300: #c8c8c8; --color-grey-350: #bfbfbf;
+  --color-grey-400: #b5b5b5; --color-grey-450: #acacac; --color-grey-500: #a3a3a3; --color-grey-550: #939393;
+  --color-grey-600: #828282; --color-grey-650: #727272; --color-grey-700: #626262; --color-grey-750: #525252;
+  --color-grey-800: #414141; --color-grey-850: #313131; --color-grey-900: #212121; --color-grey-950: #0a0a0a;
+}
+
+/* ───────── Tokens: semantic ───────── */
+:root {
+  --color-text-primary: var(--color-grey-950);
+  --color-text-secondary: var(--color-grey-800);
+  --color-text-muted: var(--color-grey-750);
+  --color-text-subtle: var(--color-grey-500);
+  --color-text-inverse: #ffffff;
+  --color-accent: var(--color-blue-500);
+
+  --color-border-strong: var(--color-grey-950);
+  --color-border-default: var(--color-grey-250);
+  --color-border-muted: var(--color-blue-25);
+  --color-border-subtle: var(--color-grey-150);
+  --color-border-subtlier: var(--color-grey-50);
+
+  --color-surface-page: #ffffff;
+  --color-surface-muted: var(--color-blue-25);
+  --color-surface-placeholder: var(--color-grey-50);
+  --color-surface-bar: var(--color-grey-150);
+  --color-status-available: #16a34a;
+
+  --typography-body-line-height: 24px;
+  --typography-body-font-size: 16px;
+  --typography-body-paragraph-spacing: 8px;
+
+  --spacing-padding-section-top-bottom: 48px;
+  --spacing-padding-section-left-right: 80px;
+  --spacing-padding-hero-top: 96px;
+  --spacing-padding-hero-bottom: 48px;
+  --spacing-vertical-section: 64px;
+  --spacing-vertical-sub-section: 40px;
+  --sizing-sub-section-max-width: 1280px;
+
+  /* effect style "elevation" */
+  --effect-elevation: 0 1px 6px rgba(0, 0, 0, 0.04);
+}
+
+/* ───────── Base ───────── */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 88px; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--color-surface-page);
+  color: var(--color-text-primary);
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+p, h1, h2, h3 { margin: 0; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 4px; border-radius: 4px; }
+img { display: block; }
+
+/* ───────── Text styles (Figma names → classes; component selectors share them) ───────── */
+/* Inter weights: Regular 400, Medium 500, Semi Bold 600. Letter-spacing in em = Figma % */
+.t-display-hero, .hero-title { font-size: 96px; line-height: 96px; font-weight: 600; letter-spacing: -0.035em; }
+.t-heading-page-title { font-size: 88px; line-height: 88px; font-weight: 600; letter-spacing: -0.035em; }
+.t-heading-section, .h-section { font-size: 36px; line-height: 40px; font-weight: 600; letter-spacing: -0.02em; }
+.t-heading-card, .card-title { font-size: 40px; line-height: 40px; font-weight: 600; letter-spacing: -0.03em; }
+.t-heading-next { font-size: 56px; line-height: 68px; font-weight: 600; letter-spacing: -0.03em; }
+.t-heading-lead, .lead { font-size: 28px; line-height: 40px; font-weight: 500; letter-spacing: -0.01em; }
+.t-heading-subsection, .h-sub { font-size: 24px; line-height: 28px; font-weight: 600; letter-spacing: -0.01em; }
+.t-stat-large { font-size: 64px; line-height: 64px; font-weight: 600; letter-spacing: -0.04em; }
+.t-stat-xlarge { font-size: 88px; line-height: 88px; font-weight: 600; letter-spacing: -0.04em; }
+.t-stat-small { font-size: 32px; line-height: 32px; font-weight: 600; letter-spacing: -0.04em; }
+.t-stat-medium { font-size: 48px; line-height: 48px; font-weight: 600; letter-spacing: -0.04em; }
+.t-heading-site-name, .site-header__name { font-size: 20px; line-height: 28px; font-weight: 600; letter-spacing: 0; }
+.t-heading-contact-email { font-size: 40px; line-height: 48px; font-weight: 600; letter-spacing: -0.03em; }
+.t-body-intro, .hero-intro { font-size: 24px; line-height: 36px; font-weight: 400; letter-spacing: 0; }
+.t-body-default, body { font-size: var(--typography-body-font-size); line-height: var(--typography-body-line-height); font-weight: 400; letter-spacing: 0; }
+.t-body-strong, .principle__title, .job__company { font-size: var(--typography-body-font-size); line-height: var(--typography-body-line-height); font-weight: 600; letter-spacing: 0; }
+.t-body-medium, .detail__value, .btn, .main-nav a { font-size: var(--typography-body-font-size); line-height: var(--typography-body-line-height); font-weight: 500; letter-spacing: 0; }
+.t-body-small-medium, .principle__num { font-size: var(--typography-body-font-size); line-height: var(--typography-body-line-height); font-weight: 500; letter-spacing: 0; }
+.t-caption-default, .detail__label, .about-languages dt, .note, .legend { font-size: 12px; line-height: 16px; font-weight: 400; letter-spacing: 0; }
+.t-caption-medium, .tag { font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: 0; }
+.t-caption-strong { font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0; }
+.t-label-eyebrow, .eyebrow { font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; }
+.t-label-overline { font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+
+/* ───────── Layout ───────── */
+.wrap { width: 100%; max-width: var(--sizing-sub-section-max-width); margin-inline: auto; }
+
+/* Header */
+.site-header {
+  position: sticky; top: 0; z-index: 10;
+  background: var(--color-surface-page);
+  border-bottom: 1px solid var(--color-border-default);
+  padding: 28px var(--spacing-padding-section-left-right);
+}
+.site-header__content { max-width: var(--sizing-sub-section-max-width); margin-inline: auto; display: flex; align-items: center; justify-content: space-between; }
+.main-nav { display: flex; gap: 32px; }
+/* nav-link states */
+.main-nav a { transition: color .15s ease; }
+.main-nav a:hover { color: var(--color-grey-600); }
+.main-nav a:active { color: var(--color-grey-450); }
+.main-nav a[aria-disabled="true"] { color: var(--color-grey-400); pointer-events: none; cursor: default; }
+
+/* Sections */
+.section { padding: var(--spacing-padding-section-top-bottom) var(--spacing-padding-section-left-right); display: flex; flex-direction: column; gap: var(--spacing-vertical-section); }
+.section--hero { padding-top: var(--spacing-padding-hero-top); padding-bottom: var(--spacing-padding-hero-bottom); }
+.sub-section { width: 100%; max-width: var(--sizing-sub-section-max-width); margin-inline: auto; }
+.sub-section--split { display: flex; justify-content: space-between; align-items: flex-start; gap: 40px; }
+
+.eyebrow { color: var(--color-text-muted); }
+.accent { color: var(--color-accent); }
+
+/* Hero */
+.hero-copy { display: flex; flex-direction: column; gap: 24px; align-items: flex-start; }
+.hero-intro { color: var(--color-text-secondary); max-width: 869px; }
+
+.details { display: flex; gap: 40px; padding: 28px 0; border-top: 1px solid var(--color-border-subtle); border-bottom: 1px solid var(--color-border-subtle); }
+.detail { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.detail__label { color: var(--color-text-muted); }
+
+/* Section headings */
+.h-section { white-space: nowrap; }
+.section-body { width: 845px; max-width: 100%; }
+.section-body--stack { display: flex; flex-direction: column; gap: var(--spacing-vertical-sub-section); align-items: flex-start; }
+
+/* Selected work cards */
+.card { display: grid; grid-template-columns: minmax(0, 737fr) minmax(0, 479fr); gap: 64px; align-items: stretch; }
+.image-area {
+  background: var(--color-surface-muted);
+  border-radius: 12px;
+  padding: 40px 40px 0;
+  overflow: hidden;
+}
+.image-area__content { overflow: hidden; }
+/* image-holder variants (Figma component set "image-holder": style accent|neutral, size lg|sm, state enabled|hover).
+   The zoom hover overlay is opt-in: add .image-area--zoomable ONLY to holders annotated "Zoom" in Figma.
+   None of the home page holders are annotated, so none of them have it. */
+.image-area { position: relative; }
+.image-area--neutral { background: var(--color-grey-100); }
+.image-area--sm { padding: 16px; border-radius: 12px; }
+.image-area--lg { padding: 40px; }
+/* Zoomable holders: dark overlay on hover (no icon); click opens the enlarged view. */
+.image-area--zoomable { cursor: zoom-in; }
+.image-area--zoomable::after {
+  content: ""; position: absolute; inset: 0; border-radius: 12px; z-index: 3; pointer-events: none;
+  background: rgba(10, 10, 10, 0.2);
+  opacity: 0; transition: opacity .15s ease;
+}
+.image-area--zoomable:hover::after, .image-area--zoomable:focus-visible::after { opacity: 1; }
+.image-holder__caption { color: var(--color-text-muted); font-size: 16px; line-height: 24px; }
+
+.image-frame { position: relative; width: 100%; aspect-ratio: 657 / 320; }
+.image-frame img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; }
+.image-frame--bleed img { left: -0.91%; top: -1.56%; width: 101.82%; height: 103.75%; }
+
+.card-content { display: flex; flex-direction: column; gap: 16px; align-items: flex-start; min-width: 0; }
+.card-text { color: var(--color-text-secondary); }
+.card-tags { display: flex; flex-wrap: wrap; gap: 8px; width: 100%; }
+.spacer { flex: 1 1 0; min-height: 0; }
+
+.tag { background: var(--color-grey-50); border-radius: 4px; padding: 8px 12px; color: var(--color-text-muted); white-space: nowrap; }
+
+/* ───────── Buttons ─────────
+   variants: primary, secondary, accent-flat, flat (= accent-flat-dense); sizes: md (default), lg; states: hover, pressed (:active), disabled */
+.btn { display: inline-flex; align-items: center; justify-content: center; border: 1px solid transparent; border-radius: 8px; font-family: inherit; white-space: nowrap; cursor: pointer; transition: background-color .15s ease, color .15s ease, border-color .15s ease; }
+.btn:disabled, .btn[aria-disabled="true"] { cursor: default; pointer-events: none; }
+
+.btn--primary { padding: 12px 20px; background: var(--color-text-primary); color: var(--color-text-inverse); }
+.btn--primary:hover { background: var(--color-grey-750); }
+.btn--primary:active { background: var(--color-grey-600); }
+.btn--primary:disabled, .btn--primary[aria-disabled="true"] { background: var(--color-grey-350); color: var(--color-grey-100); }
+
+.btn--secondary { padding: 12px 20px; background: transparent; border-color: var(--color-border-strong); color: var(--color-text-primary); }
+.btn--secondary:hover { background: var(--color-grey-150); border-color: var(--color-border-default); }
+.btn--secondary:active { background: var(--color-grey-50); border-color: var(--color-border-default); color: var(--color-text-secondary); }
+.btn--secondary:disabled, .btn--secondary[aria-disabled="true"] { background: transparent; border-color: var(--color-grey-500); color: var(--color-grey-650); }
+
+.btn--accent-flat { padding: 12px 20px; background: transparent; color: var(--color-accent); }
+.btn--accent-flat:hover { background: var(--color-blue-100); }
+.btn--accent-flat:active { background: var(--color-blue-50); }
+.btn--accent-flat:disabled, .btn--accent-flat[aria-disabled="true"] { background: transparent; color: var(--color-blue-150); }
+
+.btn--flat { padding: 0; border: 0; background: transparent; color: var(--color-accent); }
+.btn--flat:hover { color: var(--color-blue-350); }
+.btn--flat:active { color: var(--color-blue-250); }
+.btn--flat:disabled, .btn--flat[aria-disabled="true"] { color: var(--color-blue-150); }
+
+.btn--lg { padding: 16px 28px; }
+
+/* About */
+.about-lead { display: flex; flex-direction: column; gap: 24px; }
+.about-lead__text { display: flex; flex-direction: column; gap: 16px; }
+.about-lead__text p:last-child { color: var(--color-text-secondary); }
+.about-languages { display: flex; flex-direction: column; gap: 4px; }
+.about-languages dd { margin: 0; color: var(--color-text-secondary); }
+.about-languages dt { color: var(--color-text-muted); }
+
+.principles { display: flex; gap: 24px; padding: 28px 0; border-top: 1px solid var(--color-border-subtle); border-bottom: 1px solid var(--color-border-subtle); }
+.principle { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+.principle__num { color: var(--color-accent); }
+.principle__text { display: flex; flex-direction: column; gap: 8px; }
+.principle__desc { color: var(--color-text-secondary); }
+
+.h-sub { white-space: nowrap; }
+.table-wrap { display: flex; flex-direction: column; gap: 16px; width: 845px; max-width: 100%; }
+.job { display: flex; gap: 24px; padding: 20px 0; }
+.job + .job { border-top: 1px solid var(--color-border-subtle); }
+.job__years { width: 104px; flex: none; color: var(--color-text-muted); }
+.job__company { width: 160px; flex: none; }
+.job__role { width: 248px; flex: none; }
+.job__field { flex: 1 1 0; min-width: 0; color: var(--color-text-muted); }
+.startup { font-size: 10.32px; line-height: 24px; font-weight: 600; color: var(--color-accent); vertical-align: baseline; }
+/* Startup marker after a company name sits as a superscript (not in the legend) */
+.job__company .startup { position: relative; top: -0.55em; line-height: 0; margin-left: 2px; }
+.note { color: var(--color-text-subtle); }
+.legend { display: flex; gap: 4px; color: var(--color-text-muted); }
+.legend .startup { line-height: 16px; }
+
+/* Footer */
+.site-footer { border-top: 1px solid var(--color-border-strong); background: var(--color-surface-page); padding: var(--spacing-padding-section-top-bottom) var(--spacing-padding-section-left-right); }
+.site-footer__body { max-width: var(--sizing-sub-section-max-width); margin-inline: auto; display: flex; flex-direction: column; gap: 24px; }
+.footer-email { display: inline-flex; align-items: center; justify-content: center; align-self: flex-start; font-size: 40px; line-height: 48px; font-weight: 600; letter-spacing: -0.03em; white-space: nowrap; color: var(--color-text-primary); transition: color .15s ease; }
+.footer-email:hover { color: var(--color-accent); }
+.footer-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; }
+.contact-links { display: flex; gap: 24px; }
+
+/* ───────── Tablet ───────── */
+@media (max-width: 1100px) {
+  :root { --spacing-padding-section-left-right: 40px; }
+  .hero-title { font-size: 72px; line-height: 72px; }
+  .card { grid-template-columns: 1fr; gap: 32px; }
+  .sub-section--split { flex-direction: column; gap: 24px; }
+  .details { flex-wrap: wrap; }
+  .detail { flex: 1 1 calc(50% - 20px); }
+  .principles { flex-wrap: wrap; }
+  .principle { flex: 1 1 calc(50% - 12px); }
+}
+
+/* ───────── Mobile (no mobile frame in the Figma node — sensible stacking) ───────── */
+@media (max-width: 640px) {
+  :root { --spacing-padding-section-left-right: 20px; --spacing-padding-hero-top: 48px; --spacing-vertical-section: 40px; }
+  .site-header { padding: 20px var(--spacing-padding-section-left-right); }
+  .main-nav { gap: 20px; }
+  .hero-title { font-size: 44px; line-height: 48px; letter-spacing: -0.03em; }
+  .hero-intro { font-size: 18px; line-height: 28px; }
+  .details, .principles { flex-direction: column; gap: 20px; }
+  .detail, .principle { flex: none; }
+  .h-section { font-size: 28px; line-height: 32px; }
+  .lead { font-size: 22px; line-height: 32px; }
+  .card-title { font-size: 28px; line-height: 32px; }
+  .image-area { padding: 20px 20px 0; }
+  .job { flex-wrap: wrap; gap: 4px 24px; }
+  .job__years, .job__company, .job__role { width: auto; }
+  .job__years { width: 104px; }
+  .footer-email { font-size: 26px; line-height: 32px; white-space: normal; word-break: break-word; }
+  .footer-row { flex-direction: column; }
+  .contact-links { flex-wrap: wrap; }
+}
+
+/* ───────── Reveal from bottom (needs home.js) ─────────
+   Set any of these per element, inline or in your own CSS rule — all optional:
+     --d     delay before it starts            (default 0ms)
+     --dur   animation length                  (default 1s)
+     --dist  how far it rises from             (default 120px)
+     --ease  easing curve                      (default cubic-bezier(0.22, 1, 0.70, 1))
+   Example: <p data-reveal style="--d:200ms; --dur:600ms; --dist:40px">…</p> */
+/* Only hidden once the script has run, so text is never lost if JS is off. */
+.reveal-on [data-reveal] { opacity: 0; transform: translateY(var(--dist, 120px)); }
+.reveal-on [data-reveal].is-in {
+  animation: reveal-up var(--dur, 1s) var(--ease, cubic-bezier(0.22, 1, 0.70, 1)) both;
+  animation-delay: calc(var(--d, 0ms) + 120ms);
+}
+@keyframes reveal-up {
+  from { opacity: 0; transform: translateY(var(--dist, 120px)); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal-on [data-reveal] { opacity: 1; transform: none; }
+  .reveal-on [data-reveal].is-in { animation: none; }
+}
+
+/* ───────── Fade in (needs home.js) ─────────
+   Add data-fade to an element: it fades in without moving. Optional per element:
+     --d (delay, default 0ms)   --dur (length, default 1s)   --ease (default ease-out)
+   Example: <img data-fade style="--d:200ms; --dur:1.5s"> */
+.reveal-on [data-fade] { opacity: 0; }
+.reveal-on [data-fade].is-in {
+  animation: fade-in var(--dur, 1s) var(--ease, ease-out) both;
+  animation-delay: calc(var(--d, 0ms) + 120ms);
+}
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .reveal-on [data-fade] { opacity: 1; }
+  .reveal-on [data-fade].is-in { animation: none; }
+}

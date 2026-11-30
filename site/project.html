@@ -3,415 +3,413 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>HQ Enterprise Product Redesign — Denys Zagorodny</title>
-<meta name="description" content="Case study: reorganizing the information architecture and booking workflow of HQ, a corporate mobility platform.">
-<meta property="og:type" content="website">
+<title>Simplifying a complex enterprise transportation platform — Denys Zagorodny</title>
+<meta name="description" content="Case study: redesigning the information architecture and booking experience of HQ, an enterprise ground transportation platform, without removing the functionality customers rely on.">
+<meta property="og:type" content="article">
 <meta property="og:site_name" content="Denys Zagorodny">
-<meta property="og:title" content="HQ Enterprise Product Redesign — Denys Zagorodny">
-<meta property="og:description" content="Case study: reorganizing the information architecture and booking workflow of HQ, a corporate mobility platform.">
-<meta property="og:url" content="https://denyszag.com/project">
-<meta name="twitter:card" content="summary">
-<link rel="canonical" href="https://denyszag.com/project">
+<meta property="og:title" content="Simplifying a complex enterprise transportation platform — Denys Zagorodny">
+<meta property="og:url" content="https://denyszag.com/project.html">
+<link rel="canonical" href="https://denyszag.com/project.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="case-study.css">
 </head>
-<body>
-<div class="page">
+<body id="top">
 
-  <!-- header -->
-  <header class="header">
-    <nav class="nav" aria-label="Main">
-      <a class="tab" href="index.html">Denys Zagorodny</a>
-      <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
-        <svg class="icon-menu" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 4.66536V3.33203H14V4.66536H2ZM2 12.6654V11.332H14V12.6654H2ZM2 8.66536V7.33203H14V8.66536H2Z" fill="currentColor"/></svg>
-        <svg class="icon-close" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.4 19 5 17.6l5.6-5.6L5 6.4 6.4 5l5.6 5.6L17.6 5 19 6.4 13.4 12l5.6 5.6-1.4 1.4-5.6-5.6L6.4 19Z" fill="currentColor"/></svg>
-      </button>
-      <div class="nav__menu" id="nav-menu">
-        <div class="nav-primary">
-          <a class="tab" href="index.html#latest-projects">Latest Projects</a>
-          <a class="tab" href="index.html#about-me">About Me</a>
-        </div>
-        <div class="nav-secondary">
-          <a class="tab" href="#contact">Contact</a>
-          <a class="tab" href="assets/resume-denys-2026.pdf" download="Denys-Zagorodny-Resume-2026.pdf">Resume <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M7.33464 2.66797V10.7846L3.6013 7.0513L2.66797 8.0013L8.0013 13.3346L13.3346 8.0013L12.4013 7.0513L8.66797 10.7846V2.66797H7.33464Z" fill="currentColor"/></svg></a>
-        </div>
-      </div>
+<header class="site-header">
+  <div class="site-header__content">
+    <a class="site-header__name" href="index.html">Denys Zagorodny</a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="index.html#work">Work</a>
+      <a href="index.html#about">About</a>
+      <a href="#contact">Contact</a>
     </nav>
-  </header>
+  </div>
+</header>
 
-  <!-- body -->
-  <main class="body">
+<main>
 
-    <!-- Hero -->
-    <section class="project-hero wrap" id="hero">
-      <h1 class="h1" data-reveal style="--d:0ms">HQ Enterprise Product Redesign</h1>
-      <div class="tags lg" data-reveal style="--d:160ms">
-        <span>Information architecture</span><span class="sq"></span>
-        <span>Workflow redesign</span>
-      </div>
-    </section>
-
-    <!-- About Project -->
-    <section class="section" id="about-project">
-      <h2 class="h2-header h2">About Project</h2>
-      <div class="about" data-reveal style="--d:100ms">
-        <div class="about__text">
-          <div class="copy">
-            <p class="lg">HQ is a complex corporate mobility platform serving employees who book for themselves, assistants, travel managers, and administrators.</p>
-            <span class="rule"></span>
-            <p>The redesign explores how the product could be reorganized to simplify complex workflows, reduce duplication, improve discoverability, and create a scalable foundation for future growth.</p>
-          </div>
-          <div class="card-group cols-2">
-            <div class="card">
-              <div class="card__head label">Role</div><div class="card__sep"></div>
-              <div class="card__body"><ul class="list"><li>Product designer (solo)</li></ul></div>
-            </div>
-            <div class="card">
-              <div class="card__head label">Scope</div><div class="card__sep"></div>
-              <div class="card__body"><ul class="list"><li>Information architecture</li><li>Booking workflows</li></ul></div>
-            </div>
-          </div>
-        </div>
-        <div class="shot about__image" data-label="HQ product collage"><picture><source media="(max-width: 760px)" srcset="assets/image/about-project-mobile.png"><img src="assets/image/about-project.png" alt="Collage: New York map with a car, a passenger in a car, the HQ New booking screen and a phone in hand"></picture></div>
-      </div>
-    </section>
-
-    <!-- The Challenge -->
-    <section class="section" id="challenge">
-      <h2 class="h2-header h2">The Challenge</h2>
-      <div class="intro-block narrow center">
-        <p class="lg">As HQ expanded, related features became scattered across the product, increasing navigation complexity and making core workflows harder to understand.</p>
-        <span class="rule"></span>
-        <p>My goal was to simplify the experience without redesigning the entire platform, focusing on the information architecture and the primary booking workflow.</p>
-      </div>
-    </section>
-
-    <!-- Understanding the Product -->
-    <section class="section" id="understanding-product">
-      <h2 class="h2-header h2">Understanding the Product</h2>
-      <div class="tags questions lg" data-reveal style="--d:100ms">
-        <span>What is each area for?</span><span class="sq"></span>
-        <span>Who uses it, and what actions does it support?</span><span class="sq"></span>
-        <span>How is it connected to other parts of the system?</span>
-      </div>
-
-      <div class="sub" id="product-areas" data-reveal style="--d:100ms">
-        <h3 class="h3 center">Main Product Areas</h3>
-        <div class="card-group cols-5">
-          <div class="card"><div class="card__head label">New Booking</div><div class="card__sep"></div><div class="card__body">Create a ground transportation booking</div></div>
-          <div class="card"><div class="card__head label">Manage Booking</div><div class="card__sep"></div><div class="card__body">Manage upcoming and past rides</div></div>
-          <div class="card"><div class="card__head label">Manage Employees</div><div class="card__sep"></div><div class="card__body">Manage employee profiles and preferences</div></div>
-          <div class="card"><div class="card__head label">Admin Settings</div><div class="card__sep"></div><div class="card__body">Configure administrative functionality</div></div>
-          <div class="card"><div class="card__head label">Search Receipts</div><div class="card__sep"></div><div class="card__body">Find receipts for completed rides</div></div>
-        </div>
-      </div>
-
-      <div class="sub" id="personas" data-reveal style="--d:100ms">
-        <h3 class="h3 center">Personas</h3>
-        <div class="personas" data-reveal style="--d:0ms">
-          <div class="persona">
-            <div class="persona__who"><span class="avatar" data-initials="SB"><img src="assets/image/avatar-self-booker.png" alt=""></span>Self-booker</div>
-            <div class="bubble"><div class="bubble__tip"><img src="assets/icon/pointer.svg" alt=""></div><p class="bubble__body">“I need to quickly arrange and manage transportation for myself.”</p></div>
-          </div>
-          <div class="persona" data-reveal style="--d:0ms">
-            <div class="persona__who"><span class="avatar avatar--warm" data-initials="AS"><img src="assets/image/avatar-assistant.png" alt=""></span>Assistant</div>
-            <div class="bubble"><div class="bubble__tip"><img src="assets/icon/pointer.svg" alt=""></div><p class="bubble__body">“I need to arrange and manage transportation for another employee.”</p></div>
-          </div>
-          <div class="persona" data-reveal style="--d:0ms">
-            <div class="persona__who"><span class="avatar avatar--warm" data-initials="TM"><img src="assets/image/avatar-travel-manager.png" alt=""></span>Travel Manager</div>
-            <div class="bubble"><div class="bubble__tip"><img src="assets/icon/pointer.svg" alt=""></div><p class="bubble__body">“I need to efficiently arrange and manage transportation for multiple people.”</p></div>
-          </div>
-          <div class="persona" data-reveal style="--d:0ms">
-            <div class="persona__who"><span class="avatar" data-initials="AD"><img src="assets/image/avatar-administrator.png" alt=""></span>Administrator</div>
-            <div class="bubble"><div class="bubble__tip"><img src="assets/icon/pointer.svg" alt=""></div><p class="bubble__body">“I need to configure the platform, users, permissions, and transportation settings for my organization.”</p></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- The Problems -->
-    <section class="section" id="problems">
-      <h2 class="h2-header h2">The Problems</h2>
-      <div class="card-group cols-3" data-reveal style="--d:100ms">
-        <div class="card"><div class="card__head label">Navigation</div><div class="card__sep"></div>
-          <div class="card__body"><ul class="list"><li>Features organized around pages, not tasks</li><li>Inconsistent terminology</li><li>Competing primary and supporting actions</li></ul></div></div>
-        <div class="card"><div class="card__head label">Booking</div><div class="card__sep"></div>
-          <div class="card__body"><ul class="list"><li>Ambiguous roles and labels</li><li>Closely related decisions split across steps</li><li>Secondary content adds complexity</li></ul></div></div>
-        <div class="card"><div class="card__head label">Scalability</div><div class="card__sep"></div>
-          <div class="card__body"><ul class="list"><li>Duplicate administrative areas</li><li>Related tools spread across the product</li><li>Limited room for future growth</li></ul></div></div>
-      </div>
-    </section>
-
-    <!-- Rethinking the IA -->
-    <section class="section" id="rethinking-ia">
-      <h2 class="h2-header h2">Rethinking the Information Architecture</h2>
-      <div class="split" id="principles">
-        <div class="col" data-reveal style="--d:0ms">
-          <p class="lg">The existing navigation had grown around individual features rather than clear user tasks.</p>
-          <span class="rule"></span>
-          <p>Related functionality was spread across multiple areas, while supporting and administrative tools competed with core workflows at the same navigation level.</p>
-        </div>
-        <div class="divider"></div>
-        <div class="col col--list" data-reveal style="--d:100ms">
-          <p class="label">Principles Behind the New Structure</p>
-          <ul class="list">
-            <li>Group functionality by user task, not by individual feature</li>
-            <li>Keep the primary navigation focused on the product’s main workflows</li>
-            <li>Place supporting functionality close to the workflow where it is used</li>
-            <li>Consolidate overlapping employee and administration controls</li>
-            <li>Use clearer, more predictable terminology</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="sub sub--tight" id="existing-ia">
-        <h3 class="h3 center">Existing Information Architecture</h3>
-        <div class="trees-scroll">
-          <div class="trees trees--old">
-            <div class="tree"><div class="tree__title">New Booking</div><ul><li>Passenger Info</li><li>Date and Location</li><li>Car and Payment</li><li class="end">Summary</li></ul></div>
-            <div class="tree"><div class="tree__title">Manage Booking</div><ul><li>Upcoming Rides</li><li>Ride History</li><li class="end">Favorites</li></ul></div>
-            <div class="tree"><div class="tree__title">Coverage Map</div><ul><li class="end">Coverage Map</li></ul></div>
-            <div class="tree"><div class="tree__title">Manage Employees</div><ul><li>Manage Employees</li><li class="end">Approve Book-on-behalf Request</li></ul></div>
-            <div class="tree"><div class="tree__title">Search Receipts</div><ul><li class="end">Search Receipts</li></ul></div>
-            <div class="tree"><div class="tree__title">Outstanding Charges</div><ul><li class="end">Outstanding Charges</li></ul></div>
-            <div class="tree"><div class="tree__title">Reports</div><ul><li>Rides</li><li>Ride Summary</li><li>Top Routes</li><li class="end">Custom Reports</li></ul></div>
-            <div class="tree"><div class="tree__title">Dashboard</div><ul><li>Rides</li><li class="end">Sustainability</li></ul></div>
-            <div class="tree"><div class="tree__title">Admin Settings</div><ul><li>Notifications and Messages</li><li>Car Lines</li><li>Tags</li><li class="end">Integrations</li></ul></div>
-            <div class="tree"><div class="tree__title">Event Booking</div><ul><li class="end">Event Booking</li></ul></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="sub sub--tight" id="proposed-ia">
-        <h3 class="h3 center">Proposed Information Architecture</h3>
-        <div class="trees-scroll">
-          <div class="trees trees--new">
-            <div class="tree"><div class="tree__title">Booking</div><ul>
-              <li>Book a Ride</li>
-              <li class="l2 pl">Ride Details</li><li class="l2 pl">Date and Location</li><li class="l2 pl">Car and Service</li><li class="l2 pl end">Summary</li>
-              <li>Request Event Transport</li><li>Favorites</li><li class="end">Coverage Map</li>
-            </ul></div>
-            <div class="tree"><div class="tree__title">Rides</div><ul><li>Upcoming Rides</li><li>Outstanding Charges</li><li>Ride History</li><li class="end">Receipts</li></ul></div>
-            <div class="tree"><div class="tree__title">User Management</div><ul><li>Manage Users</li><li>Blocked Users</li><li class="end">Approve Book-on-behalf Request</li></ul></div>
-            <div class="tree"><div class="tree__title">Insights</div><ul>
-              <li>Ride Analytics</li><li>Sustainability Analytics</li><li class="end">Reports</li>
-              <li class="l2">Rides</li><li class="l2">Ride Summary</li><li class="l2">Top Routes</li><li class="l2 end">Custom Reports</li>
-            </ul></div>
-            <div class="tree"><div class="tree__title">Administration</div><ul><li>Notifications and Messages</li><li>Car Lines</li><li>Tags</li><li class="end">Integrations</li></ul></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Redesigning the Booking Experience -->
-    <section class="section" id="booking-experience">
-      <h2 class="h2-header h2">Redesigning the Booking Experience</h2>
-      <p class="lg center narrow">New Booking is HQ’s primary workflow, but the existing experience separates closely related decisions across multiple steps and exposes users to booking rules that are not always easy to understand.</p>
-
-      <div class="sub" id="steps" data-tabs>
-        <div class="tab-bar">
-          <button class="icon-btn tab-bar__prev" type="button" data-tab-prev aria-label="Previous"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M5.21602 8.66602L8.94935 12.3993L7.99935 13.3327L2.66602 7.99935L7.99935 2.66602L8.94935 3.59935L5.21602 7.33268H13.3327V8.66602H5.21602Z" fill="currentColor"/></svg></button>
-          <div class="tabs" role="tablist" aria-label="Booking steps">
-            <button type="button" role="tab" id="tab-passenger-info" aria-controls="panel-passenger-info" aria-selected="true">Passenger Info</button>
-            <button type="button" role="tab" id="tab-date-and-location" aria-controls="panel-date-and-location" aria-selected="false" tabindex="-1">Date and Location</button>
-            <button type="button" role="tab" id="tab-car-and-payment" aria-controls="panel-car-and-payment" aria-selected="false" tabindex="-1">Car and Payment</button>
-            <button type="button" role="tab" id="tab-summary" aria-controls="panel-summary" aria-selected="false" tabindex="-1">Summary</button>
-          </div>
-          <button class="icon-btn tab-bar__next" type="button" data-tab-next aria-label="Next"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M10.7827 8.66602H2.66602V7.33268H10.7827L7.04935 3.59935L7.99935 2.66602L13.3327 7.99935L7.99935 13.3327L7.04935 12.3993L10.7827 8.66602Z" fill="currentColor"/></svg></button>
-        </div>
-
-        <div class="step" id="panel-passenger-info" role="tabpanel" aria-labelledby="tab-passenger-info" data-step>
-          <h3 class="h3 step__title"><span data-variant="before">Passenger Info</span><span data-variant="after" hidden>Ride Details</span></h3>
-          <div class="toggle" role="group" aria-label="Version"><button type="button" data-state="before" aria-pressed="true">Before</button><button type="button" data-state="after" aria-pressed="false">After</button></div>
-          <div class="step__details">
-            <div data-variant="before"><p class="label">Problems</p><ul class="list">
-              <li>The step’s name “Passenger Info” doesn’t reflect the content or the Package scenario</li>
-              <li>Passenger / Booker / Authorizing Employee relationships are difficult to understand</li>
-              <li>Secondary content—Admin Notes and Additional Emails—creates unnecessary complexity</li>
-              <li>Large map occupies valuable space before it becomes useful</li></ul></div>
-            <div data-variant="after" hidden><p class="label">Key UX Decisions</p><ul class="list">
-              <li>The step was renamed “Ride Details” to reflect its content</li>
-              <li>Clear separation between Passenger / Booker / Authorizing Employee</li>
-              <li>Secondary content—Admin Notes and Additional Emails—is placed inside a collapsible card</li>
-              <li>The map was removed from this step</li></ul></div>
-          </div>
-          <div class="step__media" data-zoom-scope>
-            <div class="shot" data-variant="before" data-label="Passenger Info — before"><img src="assets/booking/passenger-info-before.png" alt="Passenger Info step before the redesign"></div>
-            <div class="shot" data-variant="after" hidden data-label="Ride Details — after"><img src="assets/booking/after/passenger-info.png" alt="Ride Details step after the redesign"></div>
-            <button class="icon-btn zoom" type="button" data-zoom aria-label="Enlarge screenshot"><img src="assets/icon/zoom-in.svg" alt=""></button>
-          </div>
-        </div>
-
-        <div class="step" id="panel-date-and-location" role="tabpanel" aria-labelledby="tab-date-and-location" data-step hidden>
-          <h3 class="h3 step__title">Date and Location</h3>
-          <div class="toggle" role="group" aria-label="Version"><button type="button" data-state="before" aria-pressed="true">Before</button><button type="button" data-state="after" aria-pressed="false">After</button></div>
-          <div class="step__details">
-            <div data-variant="before"><p class="label">Problems</p><ul class="list">
-              <li>The user can select Point to Point (Non-airport) and subsequently select an airport, creating contradictory booking information</li>
-              <li>Airport and potentially Meet &amp; Greet functionality can appear in contexts that conflict with previous selections</li>
-              <li>Additional stops belong to the route, not Pickup</li></ul></div>
-            <div data-variant="after" hidden><p class="label">Key UX Decisions</p><ul class="list">
-              <li>The content shown reflects the selected Journey purpose</li>
-              <li>Meet &amp; Greet is shown only when Airport is selected as the Journey purpose</li>
-              <li>Additional stops are placed logically between Pickup and Drop-off</li></ul></div>
-          </div>
-          <div class="step__media" data-zoom-scope>
-            <div class="shot" data-variant="before" data-label="Date and Location — before"><img src="assets/booking/date-and-location-before.png" alt="Date and Location step before the redesign"></div>
-            <div class="shot" data-variant="after" hidden data-label="Date and Location — after"><img src="assets/booking/after/date-and-location.png" alt="Date and Location step after the redesign"></div>
-            <button class="icon-btn zoom" type="button" data-zoom aria-label="Enlarge screenshot"><img src="assets/icon/zoom-in.svg" alt=""></button>
-          </div>
-        </div>
-
-        <div class="step" id="panel-car-and-payment" role="tabpanel" aria-labelledby="tab-car-and-payment" data-step hidden>
-          <h3 class="h3 step__title"><span data-variant="before">Car and Payment</span><span data-variant="after" hidden>Car and Service</span></h3>
-          <div class="toggle" role="group" aria-label="Version"><button type="button" data-state="before" aria-pressed="true">Before</button><button type="button" data-state="after" aria-pressed="false">After</button></div>
-          <div class="step__details">
-            <div data-variant="before"><p class="label">Problems</p><ul class="list">
-              <li>Unclear whose payment methods are being used</li>
-              <li>Booking-level actions can unexpectedly change account-level defaults (e.g., a newly added credit card becomes the default payment method)</li>
-              <li>The “Special Offer” tag doesn’t provide the type of information it represents</li>
-              <li>Important information that can affect the choice of service is hidden, with no visual cue when the section is collapsed</li></ul></div>
-            <div data-variant="after" hidden><p class="label">Key UX Decisions</p><ul class="list">
-              <li>Payment method moved to the Ride Details step, next to the authorizing employee it belongs to</li>
-              <li>New credit cards can now be added only in account settings</li>
-              <li>Offers and additional conditions are shown as badges with clear labels</li></ul></div>
-          </div>
-          <div class="step__media" data-zoom-scope>
-            <div class="shot" data-variant="before" data-label="Car and Payment — before"><img src="assets/booking/car-and-payment-before.png" alt="Car and Payment step before the redesign"></div>
-            <div class="shot" data-variant="after" hidden data-label="Car and Service — after"><img src="assets/booking/after/car-and-payment.png" alt="Car and Service step after the redesign"></div>
-            <button class="icon-btn zoom" type="button" data-zoom aria-label="Enlarge screenshot"><img src="assets/icon/zoom-in.svg" alt=""></button>
-          </div>
-        </div>
-
-        <div class="step" id="panel-summary" role="tabpanel" aria-labelledby="tab-summary" data-step hidden>
-          <h3 class="h3 step__title">Summary</h3>
-          <div class="toggle" role="group" aria-label="Version"><button type="button" data-state="before" aria-pressed="true">Before</button><button type="button" data-state="after" aria-pressed="false">After</button></div>
-          <div class="step__details">
-            <div data-variant="before"><p class="label">Problems</p><ul class="list">
-              <li>Important conditions, such as the cancellation policy, possible extra charges, and the implications of metered pricing, aren’t shown before confirmation</li></ul></div>
-            <div data-variant="after" hidden><p class="label">Key UX Decisions</p><ul class="list">
-              <li>Added a short Preview and a full Details view</li>
-              <li>Important conditions are shown in both the Preview and Details views</li></ul></div>
-          </div>
-          <div class="step__media" data-zoom-scope>
-            <div class="shot" data-variant="before" data-label="Summary — before"><img src="assets/booking/summary-before.png" alt="Summary step before the redesign"></div>
-            <div class="shot" data-variant="after" hidden data-label="Summary — after"><img src="assets/booking/after/summary.png" alt="Summary step after the redesign"></div>
-            <button class="icon-btn zoom" type="button" data-zoom aria-label="Enlarge screenshot"><img src="assets/icon/zoom-in.svg" alt=""></button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Final Design -->
-    <section class="section" id="final-design">
-      <h2 class="h2-header h2">Final Design</h2>
-      <div class="sub" id="screens" data-tabs>
-        <div class="tab-bar">
-          <button class="icon-btn tab-bar__prev" type="button" data-tab-prev aria-label="Previous"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M5.21602 8.66602L8.94935 12.3993L7.99935 13.3327L2.66602 7.99935L7.99935 2.66602L8.94935 3.59935L5.21602 7.33268H13.3327V8.66602H5.21602Z" fill="currentColor"/></svg></button>
-          <div class="tabs" role="tablist" aria-label="Final design steps">
-            <button type="button" role="tab" id="final-tab-ride-details" aria-controls="final-panel-ride-details" aria-selected="true">Ride Details</button>
-            <button type="button" role="tab" id="final-tab-date-and-location" aria-controls="final-panel-date-and-location" aria-selected="false" tabindex="-1">Date and Location</button>
-            <button type="button" role="tab" id="final-tab-car-and-service" aria-controls="final-panel-car-and-service" aria-selected="false" tabindex="-1">Car and Service</button>
-            <button type="button" role="tab" id="final-tab-summary" aria-controls="final-panel-summary" aria-selected="false" tabindex="-1">Summary</button>
-          </div>
-          <button class="icon-btn tab-bar__next" type="button" data-tab-next aria-label="Next"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M10.7827 8.66602H2.66602V7.33268H10.7827L7.04935 3.59935L7.99935 2.66602L13.3327 7.99935L7.99935 13.3327L7.04935 12.3993L10.7827 8.66602Z" fill="currentColor"/></svg></button>
-        </div>
-
-        <div class="final-panel" id="final-panel-ride-details" role="tabpanel" aria-labelledby="final-tab-ride-details">
-          <h3 class="h3">Ride Details</h3>
-          <div class="final">
-            <div class="col" data-zoom-scope>
-              <div class="shot" style="aspect-ratio:1440/900" data-label="Ride Details"><img src="assets/booking/after/passenger-info.png" alt="Ride Details step, full screen"></div>
-              <button class="icon-btn zoom" type="button" data-zoom aria-label="Enlarge screenshot"><img src="assets/icon/zoom-in.svg" alt=""></button>
-            </div>
-            <div class="col" data-zoom-scope>
-              <div class="shot" style="aspect-ratio:2644/2128" data-label="Ride Details cards"><img src="assets/booking/passenger-info-cards.png" alt="Ride Details cards: passengers, journey and billing, Advanced and the Package option"></div>
-              <button class="icon-btn zoom" type="button" data-zoom aria-label="Enlarge screenshot"><img src="assets/icon/zoom-in.svg" alt=""></button>
-            </div>
-          </div>
-        </div>
-
-        <div class="final-panel" id="final-panel-date-and-location" role="tabpanel" aria-labelledby="final-tab-date-and-location" hidden>
-          <h3 class="h3">Date and Location</h3>
-          <div class="final">
-            <div class="col" data-zoom-scope>
-              <div class="shot" style="aspect-ratio:1440/900" data-label="Date and Location"><img src="assets/booking/after/date-and-location.png" alt="Date and Location step, full screen"></div>
-              <button class="icon-btn zoom" type="button" data-zoom aria-label="Enlarge screenshot"><img src="assets/icon/zoom-in.svg" alt=""></button>
-            </div>
-            <div class="col" data-zoom-scope>
-              <div class="shot" style="aspect-ratio:2764/2320" data-label="Date and Location cards"><img src="assets/booking/date-and-location-cards.png" alt="Route details cards: Favorites open, an added stop and the completed route"></div>
-              <button class="icon-btn zoom" type="button" data-zoom aria-label="Enlarge screenshot"><img src="assets/icon/zoom-in.svg" alt=""></button>
-            </div>
-          </div>
-        </div>
-
-        <div class="final-panel" id="final-panel-car-and-service" role="tabpanel" aria-labelledby="final-tab-car-and-service" hidden>
-          <h3 class="h3">Car and Service</h3>
-          <div class="final">
-            <div class="col" data-zoom-scope>
-              <div class="shot" style="aspect-ratio:1440/900" data-label="Car and Service"><img src="assets/booking/after/car-and-payment.png" alt="Car and Service step, full screen"></div>
-              <button class="icon-btn zoom" type="button" data-zoom aria-label="Enlarge screenshot"><img src="assets/icon/zoom-in.svg" alt=""></button>
-            </div>
-            <div class="col" data-zoom-scope>
-              <div class="shot" style="aspect-ratio:2764/1384" data-label="Car and Service cards"><img src="assets/booking/car-and-payment-cards.png" alt="Car and Service cards"></div>
-              <button class="icon-btn zoom" type="button" data-zoom aria-label="Enlarge screenshot"><img src="assets/icon/zoom-in.svg" alt=""></button>
-            </div>
-          </div>
-        </div>
-
-        <div class="final-panel" id="final-panel-summary" role="tabpanel" aria-labelledby="final-tab-summary" hidden>
-          <h3 class="h3">Summary</h3>
-          <div class="final">
-            <div class="col" data-zoom-scope>
-              <div class="shot" style="aspect-ratio:1440/900" data-label="Summary"><img src="assets/booking/after/summary.png" alt="Summary step, full screen"></div>
-              <button class="icon-btn zoom" type="button" data-zoom aria-label="Enlarge screenshot"><img src="assets/icon/zoom-in.svg" alt=""></button>
-            </div>
-            <div class="col" data-zoom-scope>
-              <div class="shot" style="aspect-ratio:2764/3514" data-label="Summary cards"><img src="assets/booking/summary-cards.png" alt="Summary step in Preview and Details views"></div>
-              <button class="icon-btn zoom" type="button" data-zoom aria-label="Enlarge screenshot"><img src="assets/icon/zoom-in.svg" alt=""></button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Outcome -->
-    <section class="section" id="outcome">
-      <h2 class="h2-header h2">Outcome</h2>
-      <p class="lg center narrow">I reorganized HQ into five main areas centered on user tasks and redesigned the booking experience. Related tools now sit together, while Ride Details separates passenger, booker, and authorizing employee information and keeps secondary content collapsed.</p>
-      <div class="card-group cols-2" data-reveal style="--d:100ms">
-        <div class="card"><div class="card__head label">What I learned</div><div class="card__sep"></div>
-          <div class="card__body"><ul class="list">
-            <li>Understanding the relationships between people, permissions, and tasks was essential to simplifying HQ</li>
-            <li>The product audit helped me identify where clearer grouping, terminology, and information hierarchy could address complexity</li></ul></div></div>
-        <div class="card"><div class="card__head label">What I would validate next</div><div class="card__sep"></div>
-          <div class="card__body"><ul class="list">
-            <li>I would test whether users can find receipts, manage users, and complete bookings for themselves and others</li>
-            <li>I would track task completion, navigation errors, and confusion around booking roles to assess whether the proposed changes improve usability</li></ul></div></div>
-      </div>
-      <p class="message" data-reveal style="--d:140ms">These outcomes describe design changes; their impact on usability remains to be validated.</p>
-    </section>
-
-  </main>
-
-  <!-- footer -->
-  <footer class="footer" id="contact">
-    <p class="h1">Let’s
-Connect</p>
-    <div class="contacts">
-      <a class="btn btn--outline" href="mailto:hello@denyszag.com">hello@denyszag.com</a>
-      <a class="btn btn--outline" href="https://www.linkedin.com/in/denyszagorodny" target="_blank" rel="noopener">LinkedIn <img src="assets/icon/arrow-outward.svg" alt="" width="20" height="20"></a>
+  <section class="section section--hero" id="hero" aria-label="Introduction">
+    <div class="sub-section hero-copy">
+      <p class="eyebrow" data-fade style="--d:50ms; --dur:600ms; --ease:ease-in">Case study · Enterprise product redesign · HQ</p>
+      <h1 class="hero-title hero-title--page" data-fade style="--d:300ms; --dur:1.1s; --ease:ease-in">Simplifying a complex enterprise <span class="accent">transportation platform</span></h1>
+      <p class="hero-intro" data-fade style="--d:600ms; --dur:1s; --ease:ease-in">Redesigning the information architecture and booking experience to make HQ easier to navigate and use — without removing the functionality enterprise customers rely on.</p>
     </div>
-  </footer>
+    <dl class="sub-section details" data-reveal style="margin-block:0; --d:900ms; --dur:1s; --dist:120px; --ease:ease-out">
+      <div class="detail"><dt class="detail__label">Role</dt><dd class="detail__value" style="margin:0">Independent product designer</dd></div>
+      <div class="detail"><dt class="detail__label">Project</dt><dd class="detail__value" style="margin:0">HQ - enterprise ground transportation</dd></div>
+      <div class="detail"><dt class="detail__label">Scope</dt><dd class="detail__value" style="margin:0">Product audit, information architecture, user flows, UX redesign</dd></div>
+      <div class="detail"><dt class="detail__label">Tools</dt><dd class="detail__value" style="margin:0">Figma</dd></div>
+    </dl>
+<figure class="holder sub-section ">
+  <div class="image-area image-area--lg image-area--flush" data-reveal style="--d:1.2s; --dur:1s; --dist:120px; --ease:ease-out">
+    <div class="image-area__content">
+      <img src="assets/hq-redesign/hero-cover-old-new-booking.png?v=20261129c" alt="Old and new HQ booking screens side by side" width="1200" height="560">
+    </div>
+  </div>
+</figure>
+  </section>
 
-  <button class="back-to-top" type="button" aria-label="Back to top">
-    <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M10 9.0013L6.16667 12.8346L5 11.668L10 6.66797L15 11.668L13.8333 12.8346L10 9.0013Z" fill="currentColor"/></svg>
-  </button>
+<section class="section" id="about">
+  <div class="cs-row">
+    <h2 class="t-heading-section cs-title"><span class="cs-title__num">01</span>About the project</h2>
+    <div class="cs-body">
+<div class="cs-text prose">
+        <p class="lead c-primary">HQ brings together ride booking, transportation providers, employee management, payments and reporting for corporate ground transportation.</p>
+        <div><p>It serves employees booking their own journeys, assistants booking for others and administrators managing company-wide transportation. As features and admin functions were added over time, navigation and everyday workflows grew more complex.</p>
+        <p>My role was to review the existing experience and propose improvements to two core areas. The project focused on UX structure and workflows, not a full visual redesign.</p></div>
+      </div>
+      <div class="pillars"><div class="pillar"><p class="pillar__title">Information architecture</p><p class="pillar__desc">Reorganising the product into a clearer, more predictable navigation structure.</p></div><div class="pillar"><p class="pillar__title">Booking experience</p><p class="pillar__desc">Improving how users create bookings across passenger types, authorisation and journey details.</p></div></div>
+    </div>
+  </div>
+  <figure class="holder sub-section">
+    <div class="image-area image-area--lg">
+      <p class="image-area__label t-label-overline">HQ at a glance</p>
+      <div class="image-area__content">
+        <div class="glance">
+          <div class="glance__layer"><b>People</b><span>Employees · Assistants · Travel managers · Administrators</span></div>
+          <p class="glance__arrow" aria-hidden="true">↓</p>
+          <div class="glance__layer glance__layer--accent"><b>HQ Platform</b><span>Corporate ground transportation management</span></div>
+          <p class="glance__arrow" aria-hidden="true">↓</p>
+          <div class="glance__row">
+            <div class="glance__layer"><b>Booking &amp; Rides</b><span>Create and manage transportation</span></div>
+            <div class="glance__layer"><b>People &amp; Permissions</b><span>Employee and booking access</span></div>
+            <div class="glance__layer"><b>Payments &amp; Insights</b><span>Financial records and reporting</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </figure>
+  
+</section>
+<section class="section" id="challenge">
+  <div class="cs-row">
+    <h2 class="t-heading-section cs-title"><span class="cs-title__num">02</span>The challenge</h2>
+    <div class="cs-body">
+<div class="cs-text prose">
+        <p class="lead c-primary">The product structure had become increasingly difficult to navigate.</p>
+        <div><p>Related functionality was spread across different sections, some admin features appeared in multiple places, and the navigation didn’t always reflect how users thought about their tasks.</p>
+        <p>At the same time, booking had to handle employees, guests, delegated bookings and packages — adding complexity around identifying passengers, authorising bookings and completing journey details.</p></div>
+      </div>
+      <div class="callout"><p class="callout__label t-label-overline">The challenge</p><p class="callout__text">Simplify how users navigate and book transportation without removing the advanced functionality enterprise customers rely on.</p></div>
+    </div>
+  </div>
+  <figure class="holder sub-section ">
+    <div class="image-area image-area--lg">
+      <p class="image-area__label t-label-overline">Original navigation</p>
+      <div class="image-area__content">
+        <img src="assets/hq-redesign/challenge-ia-original-annotated.png?v=20261129c" alt="The original HQ side navigation, annotated" width="1200" height="646">
+        <div class="shot-footnote"><div class="shot-footnote__head"><span class="shot-footnote__star" aria-hidden="true">*</span><p class="shot-footnote__title">A note on “Manage car lines”</p></div><p>Some screenshots of the original product show “Manage car lines” in the side navigation. This section was already planned for removal before I joined the project, so it wasn’t part of my scope and doesn’t appear in the redesigned navigation.</p></div>
+      </div>
+    </div>
+    <figcaption class="holder__caption">The original navigation.</figcaption>
+  </figure>
+  
+</section>
+<section class="section" id="understanding">
+  <div class="cs-row">
+    <h2 class="t-heading-section cs-title"><span class="cs-title__num">03</span>Understanding<br>the product</h2>
+    <div class="cs-body">
+<div class="prose"><p>Before redesigning anything, I reviewed the navigation, booking workflow, employee management, admin settings and how they connect. I also mapped user roles and permissions, because the same functionality could behave differently depending on who used it.</p>
+        <p>This showed me where complexity was necessary — and where it was caused by the product’s organisation.</p></div>
+      <div class="pillars"><div class="pillar"><p class="pillar__title">Product structure</p><p class="pillar__desc">How features were organised and connected.</p></div><div class="pillar"><p class="pillar__title">Users and permissions</p><p class="pillar__desc">How different roles interact with the same workflows.</p></div><div class="pillar"><p class="pillar__title">Core journeys</p><p class="pillar__desc">The existing booking process and its dependencies.</p></div></div>
+    </div>
+  </div>
+  <div class="grid-2 sub-section">
+    <div class="card-box"><div><p class="t-label-overline c-muted">Original information architecture</p><p class="c-muted" style="margin-top:8px">10 primary navigation entries, plus account-level utilities</p></div>
+      <ul class="chips" style="list-style:none;margin:0;padding:0"><li class="chip">01 New Booking</li><li class="chip">02 Manage Bookings</li><li class="chip">03 Coverage Map</li><li class="chip">04 Manage Employees</li><li class="chip">05 Search Receipts</li><li class="chip">06 Outstanding Charges</li><li class="chip">07 Reports</li><li class="chip">08 Dashboard</li><li class="chip">09 Admin Settings</li><li class="chip">10 Event Booking</li></ul></div>
+    <div class="card-box"><p class="t-label-overline c-muted">Users and roles</p><div><div class="role"><b>Employee</b><span>Books and manages own travel.</span></div><div class="role"><b>Assistant / Booker</b><span>Books for authorised employees.</span></div><div class="role"><b>Travel manager</b><span>Oversees organisational travel and reporting.</span></div><div class="role"><b>Administrator</b><span>Manages people, access and settings.</span></div></div></div>
+    <div class="card-box span-2" style="gap:24px"><div><p class="t-label-overline c-muted">Product dependencies</p><p class="c-muted" style="margin-top:8px">The existing product dependencies needed to be considered when reorganising the information architecture.</p></div>
+      <div class="flow"><div class="flow__sources"><div class="flow__source"><b>Employee records</b><small>Identity and org data</small></div><div class="flow__source"><b>Book-on-behalf permissions</b><small>Who can book for whom</small></div><div class="flow__source"><b>Saved addresses</b><small>Pickup and drop-off data</small></div><div class="flow__source"><b>Payment methods</b><small>Accepted and stored sources</small></div></div>
+        <span class="flow__arrow" aria-hidden="true">→</span>
+        <div class="flow__node flow__node--active"><b>Create Booking</b><small>Passenger · Journey · Vehicle · Payment</small></div>
+        <span class="flow__arrow" aria-hidden="true">→</span>
+        <div class="flow__node"><b>Ride Management</b><small>Upcoming rides · History · Receipts</small></div></div></div>
+  </div>
+</section>
+<section class="section" id="problems">
+  <div class="cs-row">
+    <h2 class="t-heading-section cs-title"><span class="cs-title__num">04</span>Key problems</h2>
+    <p class="cs-body prose">The audit revealed five recurring issues. I prioritised those affecting the product’s overall structure and its core booking journey.</p>
+  </div>
+  <div class="problems">
+    <article class="problem"><p class="problem__num">01</p><div class="problem-wrap"><h3 class="problem__title">Fragmented navigation</h3><p class="problem__desc">Related functions were spread across different sections, making the structure harder to understand.</p></div></article>
+    <article class="problem"><p class="problem__num">02</p><div class="problem-wrap"><h3 class="problem__title">Overlapping functionality</h3><p class="problem__desc">User administration appeared in multiple places without a clear boundary.</p></div></article>
+    <article class="problem"><p class="problem__num">03</p><div class="problem-wrap"><h3 class="problem__title">Inconsistent grouping</h3><p class="problem__desc">Navigation mixed user tasks, management, analytics and configuration at the same level.</p></div></article>
+    <article class="problem"><p class="problem__num">04</p><div class="problem-wrap"><h3 class="problem__title">Unclear booking responsibilities</h3><p class="problem__desc">The booking experience needed to distinguish between the person creating a booking, the person travelling and the employee authorising the journey.</p></div></article>
+    <article class="problem"><p class="problem__num">05</p><div class="problem-wrap"><h3 class="problem__title">Confusing booking terminology</h3><p class="problem__desc">Unclear language and limited flexibility create unnecessary friction for users.</p></div></article>
+  </div>
+<figure class="holder sub-section ">
+  <div class="image-area image-area--lg">
+    <p class="image-area__label t-label-overline">Fragmented navigation</p>
+    <div class="image-area__content">
+      <img src="assets/hq-redesign/problems-fragmented-nav-old-booking-screens.png?v=20261129c" alt="Old booking screens showing activities spread across separate sections" width="1200" height="211">
+      <div class="shot-notes"><p>Create new booking in separate flow.</p><p>Track and maintain rides.</p><p>Favorite rides in separate section.</p></div>
+    </div>
+  </div>
+  <figcaption class="holder__caption">Booking-related activities spread across different sections.</figcaption>
+</figure>
+<figure class="holder sub-section ">
+  <div class="image-area image-area--lg">
+    <p class="image-area__label t-label-overline">Overlapping functionality</p>
+    <div class="image-area__content image-area__content--center">
+      <img src="assets/hq-redesign/problems-overlap-admin-users-vs-employees.png?v=20261129c" alt="Manage Employees and Admin Users screens with overlapping user administration" width="1200" height="493">
+    </div>
+  </div>
+  <figcaption class="holder__caption">User administration exists in both Manage Employees (for employees) and Admin Users / Blocked Users (for admins), with an unclear boundary between them.</figcaption>
+</figure>
+<figure class="holder sub-section ">
+  <div class="image-area image-area--lg">
+    <p class="image-area__label t-label-overline">Unclear booking responsibilities</p>
+    <div class="image-area__content image-area__content--center">
+      <img src="assets/hq-redesign/problems-unclear-roles-old-passenger-step.png?v=20261129c" alt="Old passenger step that doesn’t separate booker, passenger and authoriser" width="1200" height="548">
+    </div>
+  </div>
+  <figcaption class="holder__caption">Booking needed to separate who creates it, who travels and who authorises the journey.</figcaption>
+</figure>
+<figure class="holder sub-section ">
+  <div class="image-area image-area--lg">
+    <p class="image-area__label t-label-overline">Confusing booking terminology</p>
+    <div class="image-area__content image-area__content--center">
+      <img src="assets/hq-redesign/problems-confusing-terms-old-passenger-step.png?v=20261129c" alt="Old passenger step with unclear terminology" width="1200" height="520">
+    </div>
+  </div>
+  <figcaption class="holder__caption">Unclear terminology and limited flexibility added effort.</figcaption>
+</figure>
+</section>
+<section class="section" id="rethinking">
+  <div class="cs-row">
+    <h2 class="t-heading-section cs-title"><span class="cs-title__num">05</span>Rethinking information architecture</h2>
+    <div class="cs-body">
+<div class="cs-text prose">
+        <p class="lead c-primary">From feature-led destinations to five task-led areas.</p>
+        <p>The original navigation reflected how functionality had been added over time, not a clear separation of user goals. I reorganised the product around five areas — creating bookings, managing journeys, managing users, analysing data and configuring the platform — grouping related functionality and removing duplication.</p>
+      </div>
+    </div>
+  </div>
 
+  <div class="ia-compare">
+    <div class="ia-before"><p class="t-label-overline c-muted">Before / feature-led</p><ul><li>New Booking</li><li>Manage Bookings</li><li>Coverage Map</li><li>Manage Employees</li><li>Search Receipts</li><li>Outstanding Charges</li><li>Reports</li><li>Dashboard</li><li>Admin Settings</li><li>Event Booking</li></ul><button type="button" class="btn btn--flat" data-zoom data-zoom-src="assets/hq-redesign/ia-old-detailed.png?v=20261129c" data-zoom-width="1200" data-zoom-alt="Detailed structure of the previous HQ information architecture">See detailed structure</button></div>
+    <div class="ia-after"><p class="t-label-overline c-accent">After / five task-led areas</p><div><div class="ia-after__row"><b>Booking</b><span>Create · Favorites · Coverage · Event transport</span></div><div class="ia-after__row"><b>Rides</b><span>Upcoming · History · Receipts · Charges</span></div><div class="ia-after__row"><b>User Management</b><span>Employees · Access · Blocked users</span></div><div class="ia-after__row"><b>Insights</b><span>Analytics · Reports</span></div><div class="ia-after__row"><b>Admin Settings</b><span>Messages · Car Lines · Integrations</span></div></div></div>
+  </div>
+  <div class="cs-block">
+    <h3 class="t-heading-subsection h-sub" style="white-space:normal">Key structural moves</h3>
+    <div class="moves"><div class="moves__head t-label-overline"><span>Before</span><span>After</span><span>Why</span></div><div class="moves__row"><p>Manage Bookings → Favorites</p><p>Booking → Favorites</p><p>Saved journeys are a starting point for new bookings.</p></div><div class="moves__row"><p>Admin Settings → Admin Users</p><p>User Management</p><p>Permissions belong with people.</p></div><div class="moves__row"><p>Dashboard + Reports</p><p>Insights</p><p>Related analytical tasks sit together.</p></div><div class="moves__row"><p>Coverage Map (primary nav)</p><p>Booking → Coverage</p><p>A reference tool, without cluttering the primary navigation.</p></div></div>
+  </div>
+  <figure class="holder sub-section" id="new-navigation">
+  <div class="image-area image-area--lg">
+    <p class="image-area__label t-label-overline">New navigation</p>
+    <div class="image-area__content">
+      <img src="assets/hq-redesign/ia-new-annotated.png?v=20261129c" alt="The new HQ navigation, annotated" width="1200" height="647">
+    </div>
+  </div>
+  <figcaption class="holder__caption">The new navigation.</figcaption>
+</figure>
+
+</section>
+<section class="section" id="booking">
+  <div class="cs-row">
+    <h2 class="t-heading-section cs-title"><span class="cs-title__num">06</span>Redesigning the booking experience</h2>
+    <div class="cs-body">
+<div class="cs-text prose">
+        <p class="lead c-primary">Booking is more than getting from A to B.</p>
+        <div><p>Employees book for themselves, authorised users book on behalf of others, and bookings can involve guests, packages and different payment responsibilities.</p>
+        <p>I reviewed the sequence of steps, form fields, user roles, contextual information and navigation behaviour. The redesign made the workflow clearer and more flexible while keeping the information corporate transportation requires.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cs-block">
+    <div class="sub-head">
+  <h3 class="t-heading-subsection h-sub">Clarifying passenger and<br>booking responsibilities</h3>
+  <p>The original experience didn’t always make clear the difference between the passenger, the person creating the booking and the authorising employee. I reorganised how these responsibilities were presented to make the booking context easier to understand.</p>
 </div>
-<script src="app.js"></script>
+    <div class="responsibilities"><div class="card-box card-box--default"><p class="card-box__title">Passenger</p><p class="c-muted">Who is travelling? Employee or guest.</p></div><div class="card-box card-box--default"><p class="card-box__title">Booker</p><p class="c-muted">Who creates the reservation?</p></div><div class="card-box card-box--default"><p class="card-box__title">Authorising employee</p><p class="c-muted">Who authorises the journey?</p></div></div>
+    <div class="compare sub-section"><figure class="holder ">
+  <div class="image-area image-area--sm image-area--flush image-area--neutral image-area--zoomable" tabindex="0" role="button" aria-label="Enlarge image: Old passenger step" data-zoom data-zoom-src="assets/hq-redesign/zoom/booking-passenger-step-before.png?v=20261129c" data-zoom-width="1184">
+    <div class="image-area__content">
+      <img src="assets/hq-redesign/booking-passenger-step-before-annotated.png?v=20261129c" alt="Old passenger step" width="596" height="304">
+    </div>
+  </div>
+  <figcaption class="holder__caption">Before</figcaption>
+</figure>
+<figure class="holder ">
+  <div class="image-area image-area--sm image-area--flush image-area--zoomable" tabindex="0" role="button" aria-label="Enlarge image: New ride details step with passenger responsibilities" data-zoom data-zoom-src="assets/hq-redesign/zoom/booking-ride-details-step-after.png?v=20261129c" data-zoom-width="1200">
+    <div class="image-area__content">
+      <img src="assets/hq-redesign/booking-ride-details-step-after-annotated.png?v=20261129c" alt="New ride details step with passenger responsibilities" width="596" height="304">
+    </div>
+  </div>
+  <figcaption class="holder__caption">After</figcaption>
+</figure>
+</div>
+  </div>
+  <div class="cs-block">
+    <div class="sub-head">
+  <h3 class="t-heading-subsection h-sub">Improving journey information</h3>
+  <p>I reviewed how dates, times, pickup and drop-off locations, flight details and journey options were presented, so information appears in a more relevant context — particularly for airport transportation.</p>
+</div>
+    <div class="compare sub-section"><figure class="holder ">
+  <div class="image-area image-area--sm image-area--flush image-area--neutral image-area--zoomable" tabindex="0" role="button" aria-label="Enlarge image: Old date and location step" data-zoom data-zoom-src="assets/hq-redesign/zoom/booking-date-location-step-before.png?v=20261129c" data-zoom-width="864">
+    <div class="image-area__content">
+      <img src="assets/hq-redesign/booking-date-location-step-before-annotated.png?v=20261129c" alt="Old date and location step" width="596" height="304">
+    </div>
+  </div>
+  <figcaption class="holder__caption">Before</figcaption>
+</figure>
+<figure class="holder ">
+  <div class="image-area image-area--sm image-area--flush image-area--zoomable" tabindex="0" role="button" aria-label="Enlarge image: New date and location step" data-zoom data-zoom-src="assets/hq-redesign/zoom/booking-date-location-step-after.png?v=20261129c" data-zoom-width="1200">
+    <div class="image-area__content">
+      <img src="assets/hq-redesign/booking-date-location-step-after-annotated.png?v=20261129c" alt="New date and location step" width="596" height="289" style="aspect-ratio:596/289;object-fit:cover">
+    </div>
+  </div>
+  <figcaption class="holder__caption">After</figcaption>
+</figure>
+</div>
+  </div>
+  <div class="cs-block">
+    <div class="sub-head">
+  <h3 class="t-heading-subsection h-sub">Predictable navigation, clearer review</h3>
+  <p>The proposed flow gives a clearer sense of progress and a consistent way to go back and change details. At the final step, passengers, journey, vehicle and payment are grouped so they’re easy to check before confirming.</p>
+</div>
+    <div class="compare sub-section"><figure class="holder ">
+  <div class="image-area image-area--sm image-area--flush image-area--neutral image-area--zoomable" tabindex="0" role="button" aria-label="Enlarge image: Old car and payment step" data-zoom data-zoom-src="assets/hq-redesign/zoom/booking-car-payment-step-before.png?v=20261129c" data-zoom-width="864">
+    <div class="image-area__content">
+      <img src="assets/hq-redesign/booking-car-payment-step-before-annotated.png?v=20261129c" alt="Old car and payment step" width="596" height="304">
+    </div>
+  </div>
+  <figcaption class="holder__caption">Before</figcaption>
+</figure>
+<figure class="holder ">
+  <div class="image-area image-area--sm image-area--flush image-area--zoomable" tabindex="0" role="button" aria-label="Enlarge image: New car and service step" data-zoom data-zoom-src="assets/hq-redesign/zoom/booking-car-service-step-after.png?v=20261129c" data-zoom-width="864">
+    <div class="image-area__content">
+      <img src="assets/hq-redesign/booking-car-service-step-after-annotated.png?v=20261129c" alt="New car and service step" width="596" height="304">
+    </div>
+  </div>
+  <figcaption class="holder__caption">After</figcaption>
+</figure>
+</div>
+    <div class="compare sub-section"><figure class="holder ">
+  <div class="image-area image-area--sm image-area--flush image-area--neutral image-area--zoomable" tabindex="0" role="button" aria-label="Enlarge image: Old summary step" data-zoom data-zoom-src="assets/hq-redesign/zoom/booking-summary-step-before.png?v=20261129c" data-zoom-width="864">
+    <div class="image-area__content">
+      <img src="assets/hq-redesign/booking-summary-step-before-annotated.png?v=20261129c" alt="Old summary step" width="596" height="304">
+    </div>
+  </div>
+  <figcaption class="holder__caption">Before</figcaption>
+</figure>
+<figure class="holder ">
+  <div class="image-area image-area--sm image-area--flush image-area--zoomable" tabindex="0" role="button" aria-label="Enlarge image: New summary step with preview details" data-zoom data-zoom-src="assets/hq-redesign/zoom/booking-summary-step-after.png?v=20261129c" data-zoom-width="1200">
+    <div class="image-area__content">
+      <img src="assets/hq-redesign/booking-summary-step-after-preview-details.png?v=20261129c" alt="New summary step with preview details" width="596" height="304">
+    </div>
+  </div>
+  <figcaption class="holder__caption">After</figcaption>
+</figure>
+</div>
+  </div>
+</section>
+<section class="section" id="final-design">
+  <div class="cs-row">
+    <h2 class="t-heading-section cs-title"><span class="cs-title__num">07</span>Final design</h2>
+    <div class="cs-body">
+<div class="prose"><p>The final proposal brings the reorganised information architecture and the redesigned booking experience together. The new navigation clearly separates booking, ride management, user administration, insights and settings; within booking, the structure gives more attention to passenger responsibilities, journey details and consistent interactions.</p></div>
+      <div class="callout"><p class="callout__text">Together, these changes set a clearer foundation for HQ’s upcoming product redesign.</p></div>
+    </div>
+  </div>
+
+  <figure class="holder sub-section ">
+  <div class="image-area image-area--lg">
+    <p class="image-area__label t-label-overline">Book a ride</p>
+    <div class="image-area__content">
+      <img class="img-round" src="assets/hq-redesign/final-ride-details-screen.png?v=20261129c" alt="Final book a ride screen" width="1200" height="750">
+    </div>
+  </div>
+</figure>
+
+  <div class="final-grid sub-section">
+<figure class="holder ">
+  <div class="image-area image-area--sm image-area--zoomable" tabindex="0" role="button" aria-label="Enlarge image: Final date and location screen" data-zoom data-zoom-src="assets/hq-redesign/zoom/final-date-location-screen.png?v=20261129c" data-zoom-width="1200">
+    <p class="image-area__label t-label-overline">Date and location</p>
+    <div class="image-area__content">
+      <img src="assets/hq-redesign/final-date-location-screen.png?v=20261129c" alt="Final date and location screen">
+    </div>
+  </div>
+</figure>
+<figure class="holder ">
+  <div class="image-area image-area--sm image-area--zoomable" tabindex="0" role="button" aria-label="Enlarge image: Final car and service screen" data-zoom data-zoom-src="assets/hq-redesign/zoom/final-car-service-screen.png?v=20261129c" data-zoom-width="1200">
+    <p class="image-area__label t-label-overline">Car and service</p>
+    <div class="image-area__content">
+      <img src="assets/hq-redesign/final-car-service-screen.png?v=20261129c" alt="Final car and service screen">
+    </div>
+  </div>
+</figure>
+<figure class="holder ">
+  <div class="image-area image-area--sm image-area--zoomable" tabindex="0" role="button" aria-label="Enlarge image: Final summary screen" data-zoom data-zoom-src="assets/hq-redesign/zoom/final-summary-screen.png?v=20261129c" data-zoom-width="1200">
+    <p class="image-area__label t-label-overline">Summary</p>
+    <div class="image-area__content">
+      <img src="assets/hq-redesign/final-summary-screen.png?v=20261129c" alt="Final summary screen">
+    </div>
+  </div>
+</figure>
+</div>
+</section>
+<section class="section" id="outcome">
+  <div class="cs-row">
+    <h2 class="t-heading-section cs-title"><span class="cs-title__num">08</span>Outcome</h2>
+    <div class="cs-body">
+<div class="prose"><p>The project produced a proposed information architecture and a redesigned booking experience for HQ’s enterprise transportation platform.</p></div>
+      <div class="stats">
+        <div class="stat"><p class="stat__value c-accent" data-count="5" data-count-duration="2000">5</p><p class="stat__caption">Task-led navigation areas</p></div>
+        <div class="stat"><p class="stat__value" data-count="2" data-count-delay="150" data-count-duration="2000">2</p><p class="stat__caption">Workstreams: IA and booking</p></div>
+        <div class="stat"><p class="t-label-overline c-muted">Status</p><p class="stat__caption">Redesign proposal completed. Implementation and usability validation not yet confirmed.</p></div>
+      </div>
+      <div class="outcomes"><div class="outcome"><b>Five task-led areas replace ten feature-led entries</b><span>Clearer boundaries between booking, ride management, user administration, analytics and configuration.</span></div><div class="outcome"><b>Overlapping functions consolidated</b><span>Related features and admin responsibilities consolidated for more predictable navigation.</span></div><div class="outcome"><b>A clearer booking experience</b><span>Better separation of user responsibilities, organised journey information and consistent step navigation.</span></div><div class="outcome"><b>A foundation for what’s next</b><span>The proposal is intended to inform HQ’s upcoming visual redesign.</span></div></div>
+    </div>
+  </div>
+</section>
+<section class="section" id="reflection">
+  <div class="cs-row">
+    <h2 class="t-heading-section cs-title"><span class="cs-title__num">09</span>Reflection</h2>
+    <div class="cs-body">
+      <blockquote class="quote lead" style="margin:0">Rather than simplifying the product by removing features, I focused on organising them more clearly and making the main tasks easier to understand.</blockquote>
+      <p class="prose">The biggest challenge was simplifying the experience without removing functionality enterprise users need. Improving complex B2B products means understanding not just individual screens, but how roles, permissions, workflows and information depend on one another.</p>
+    </div>
+  </div>
+  <div class="cs-row">
+    <h3 class="t-heading-subsection cs-title h-sub" style="white-space:normal">What I’d validate next</h3>
+    <div class="cs-body">
+      <p class="prose">The next step is testing the proposed navigation and booking workflow with representative HQ users, to find remaining usability issues before implementation.</p>
+      <div class="methods">
+        <div class="card-box card-box--default"><p class="card-box__title">Tree testing</p><p class="c-muted">To assess the new information architecture.</p></div>
+        <div class="card-box card-box--default"><p class="card-box__title">Task-based usability testing</p><p class="c-muted">Booking creation — especially booking on behalf of others and airport journeys.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<a class="next-case" href="design-system.html">
+  <div><p class="next-case__label t-label-eyebrow">Next case study</p><p class="next-case__title">Building a scalable design system for HQ</p></div>
+  <span class="next-case__arrow" aria-hidden="true">→</span>
+</a>
+
+<footer class="site-footer" id="contact">
+  <div class="site-footer__body">
+    <a class="footer-email" href="mailto:hello@denyszag.com">hello@denyszag.com</a>
+    <div class="footer-row">
+      <div class="contact-links">
+        <a class="btn btn--flat" href="https://www.linkedin.com/in/denyszagorodny" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn btn--flat" href="assets/resume-denys-2026.pdf" download="Denys-Zagorodny-Resume-2026.pdf">CV (PDF) ↓</a>
+      </div>
+      <a class="btn btn--flat" href="#top">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<script src="home.js"></script>
+<script src="case-study.js"></script>
 </body>
 </html>
