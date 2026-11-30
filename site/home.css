@@ -100,11 +100,18 @@ img { display: block; }
 
 /* Header */
 .site-header {
-  position: sticky; top: 0; z-index: 10;
+  position: relative; z-index: 10;
   background: var(--color-surface-page);
   border-bottom: 1px solid var(--color-border-default);
   padding: 28px var(--spacing-padding-section-left-right);
 }
+/* Header scrolls away with the page and slides back in when the user scrolls up 300px or more (needs home.js) */
+.site-header.is-pinned, .site-header.is-leaving { position: fixed; top: 0; left: 0; right: 0; }
+.site-header.is-pinned { animation: header-in .75s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.site-header.is-leaving { animation: header-out .4s cubic-bezier(0.4, 0, 0.2, 1) both; }
+@keyframes header-in { from { transform: translateY(-100%); } to { transform: translateY(0); } }
+@keyframes header-out { from { transform: translateY(0); } to { transform: translateY(-100%); } }
+@media (prefers-reduced-motion: reduce) { .site-header.is-pinned, .site-header.is-leaving { animation: none; } }
 .site-header__content { max-width: var(--sizing-sub-section-max-width); margin-inline: auto; display: flex; align-items: center; justify-content: space-between; }
 .main-nav { display: flex; gap: 32px; }
 /* nav-link states */

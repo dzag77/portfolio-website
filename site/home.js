@@ -21,3 +21,51 @@
   }, { threshold: 0.15 });
   els.forEach(function (e) { io.observe(e); });
 })();
+
+
+// Header: scrolls with the page; reappears (fixed at the top) after scrolling up 300px or more; hides again when scrolling down.
+(function () {
+  var header = document.querySelector('.site-header');
+  if (!header) return;
+  var THRESHOLD = 300;
+  var lastY = Math.max(window.pageYOffset, 0), upDist = 0, ticking = false, leaveTimer = null;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function height() { return header.offsetHeight; }
+  function pin() {
+    clearTimeout(leaveTimer);
+    document.body.style.paddingTop = height() + 'px';
+    header.classList.remove('is-leaving');
+    header.classList.add('is-pinned');
+  }
+  function unpin() {
+    clearTimeout(leaveTimer);
+    header.classList.remove('is-pinned', 'is-leaving');
+    document.body.style.paddingTop = '';
+  }
+  function leave() {
+    if (reduce) { unpin(); return; }
+    header.classList.remove('is-pinned');
+    header.classList.add('is-leaving');
+    clearTimeout(leaveTimer);
+    leaveTimer = setTimeout(unpin, 400);
+  }
+  function update() {
+    ticking = false;
+    var y = Math.max(window.pageYOffset, 0);
+    var dy = y - lastY;
+    lastY = y;
+    var shown = header.classList.contains('is-pinned');
+    if (dy < 0) upDist += -dy; else if (dy > 0) upDist = 0;
+    if (shown) {
+      if (y <= 0) unpin();
+      else if (dy > 0 && y > height()) leave();
+    } else if (header.classList.contains('is-leaving')) {
+      if (dy < 0 && upDist >= THRESHOLD) pin();
+    } else if (dy < 0 && upDist >= THRESHOLD && y > height()) {
+      pin();
+    }
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; window.requestAnimationFrame(update); }
+  }, { passive: true });
+})();
